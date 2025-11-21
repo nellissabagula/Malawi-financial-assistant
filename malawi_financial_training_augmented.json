@@ -1,0 +1,410 @@
+[
+  {
+    "prompt": "Provide financial advice for Malawi: How to open a bank account in Malawi?",
+    "completion": " To open a bank account in Malawi, visit any bank branch with your National ID, proof of residence, and passport photos. Most banks require minimum deposit of K5,000. Popular banks include National Bank of Malawi, Standard Bank, NBS Bank, and FDH Bank."
+  },
+  {
+    "prompt": "Perekani malangizo a ndalama ku Malawi: Kuti mutsegule akaunti ya banki ku Malawi?",
+    "completion": " Kuti mutsegule akaunti ya banki ku Malawi, pitani ku banki iliyonse ndi Chiphaso chanu, umboni wa kukhalako, ndi zithunzi za pasipoti. Mabanki ambiri amafuna ndalama zoyambira za K5,000. Mabanki ofalawa ndi National Bank of Malawi, Standard Bank, NBS Bank, ndi FDH Bank."
+  },
+  {
+    "prompt": "Provide financial advice for Malawi: What documents needed for bank account?",
+    "completion": " You need: 1) National ID or passport 2) Proof of address (utility bill or tenancy agreement) 3) Two passport photos 4) Minimum deposit amount 5) Tax PIN number from MRA."
+  },
+  {
+    "prompt": "Perekani malangizo a ndalama ku Malawi: Zolemba zotani zomwe zimafunika pa akaunti ya banki?",
+    "completion": " Mufunika: 1) Chiphaso kapena pasipoti 2) Umboni wa adilesi (bill ya madzi kapena magetsi) 3) Zithunzi ziwiri za pasipoti 4) Ndalama zoyambira 5) Nambala ya PIN ya msonkho kuchokera ku MRA."
+  },
+  {
+    "prompt": "Provide financial advice for Malawi: Best ways to save money in Malawi?",
+    "completion": " Good saving methods: 1) Mobile money (Airtel Money, TNM Mpamba) 2) Bank savings accounts 3) SACCOs (Savings and Credit Cooperatives) 4) Village banking groups 5) Fixed deposits in banks. Start with small regular amounts like K1,000 weekly."
+  },
+  {
+    "prompt": "Perekani malangizo a ndalama ku Malawi: Njira zabwino zosungira ndalama ku Malawi?",
+    "completion": " Njira zabwino zosungira: 1) Ndalama zam'manja (Airtel Money, TNM Mpamba) 2) Maakaunti osungira a mabanki 3) SACCOs 4) Magulu a banki ya mudzi 5) Ndalama zokhazikika m'mabanki. Yambani ndi ndalama zochepa monga K1,000 pa sabata."
+  },
+  {
+    "prompt": "Provide financial advice for Malawi: How to save with mobile money?",
+    "completion": " To save with mobile money: 1) Register with Airtel Money or TNM Mpamba 2) Set savings goals in your mind 3) Transfer small amounts daily or weekly 4) Use 'Save as you transact' features 5) Avoid unnecessary withdrawals. Mobile money is safe and convenient for small savings."
+  },
+  {
+    "prompt": "Perekani malangizo a ndalama ku Malawi: Kusunga ndalama pogwiritsa ntchito ndalama zam'manja?",
+    "completion": " Kusunga ndi ndalama zam'manja: 1) Lembetsani ndi Airtel Money kapena TNM Mpamba 2) Ikani zolinga zosungira 3) Tumizani ndalama zochepa tsiku lililonse kapena sabata 4) Gwiritsani ntchito ma feature 'Sunga pomwe ukugwira ntchito' 5) Pewani kutulutsa mosafunika. Ndalama zam'manja ndi zodzitetezera ndi zabwino pa kusunga kochepa."
+  },
+  {
+    "prompt": "Provide financial advice for Malawi: How to get small business loan in Malawi?",
+    "completion": " For small business loans: 1) Prepare business plan 2) Have bank statements 3) Provide collateral if possible 4) Good credit history helps. Options: MRFC, NECORD, commercial banks, microfinance like PRIDE Malawi. Interest rates vary from 15-30% annually."
+  },
+  {
+    "prompt": "Perekani malangizo a ndalama ku Malawi: Kuti mupeze ngongole ya bizinesi yaching'ono?",
+    "completion": " Pa ngongole ya bizinesi yaching'ono: 1) Konzani plan ya bizinesi 2) Khalani ndi ma statement a banki 3) Perekani chowoloka ngati mungathe 4) Mbiri yabwino ya ngongole imathandiza. Njira: MRFC, NECORD, mabanki, microfinance monga PRIDE Malawi. Mitengo ya ngongole imasiyana kuchokera 15-30% pa chaka."
+  },
+  {
+    "prompt": "Provide financial advice for Malawi: Requirements for personal loan?",
+    "completion": " Personal loan requirements: 1) Steady income source 2) National ID 3) Bank statements (3-6 months) 4) Employment confirmation 5) Good credit history. Loan amounts typically 2-3 times monthly salary. Compare banks for best rates."
+  },
+  {
+    "prompt": "Perekani malangizo a ndalama ku Malawi: Zofunika pa ngongole ya munthu?",
+    "completion": " Zofunika pa ngongole ya munthu: 1) Njira yokhazikika yapezeko 2) Chiphaso 3) Ma statement a banki (miyezi 3-6) 4) Chitsimikizo cha ntchito 5) Mbiri yabwino ya ngongole. Ndalama za ngongole nthawi zambiri 2-3 nthawi za moyo wamwezi. Yang'anani mabanki pa mitengo yabwino."
+  },
+  {
+    "prompt": "Provide financial advice for Malawi: How does Airtel Money work?",
+    "completion": " Airtel Money works by: 1) Register at Airtel agent with National ID 2) Deposit money into your mobile wallet 3) Send money to any Airtel number 4) Pay bills and buy airtime 5) Withdraw cash at agents. Transaction fees: Sending K1,000 costs about K30, maximum transaction is K50,000 per day."
+  },
+  {
+    "prompt": "Perekani malangizo a ndalama ku Malawi: Airtel Money imagwira ntchito bwanji?",
+    "completion": " Airtel Money imagwira ntchito motere: 1) Lembetsani ku wogulitsa Airtel ndi Chiphaso 2) Ikani ndalama mu walete yanu yam'manja 3) Tumizani ndalama kwa nambala iliyonse ya Airtel 4) Lipirani mabill ndi kugula airtime 5) Tulutsani ndalama ku ogulitsa. Ndalama zotumizira: Kutumiza K1,000 kumafuna K30, kutumiza kwambiri ndi K50,000 pa tsiku."
+  },
+  {
+    "prompt": "Provide financial advice for Malawi: TNM Mpamba registration process?",
+    "completion": " To register for TNM Mpamba: 1) Visit TNM service center or authorized agent 2) Provide National ID 3) Fill registration form 4) Get your SIM card upgraded 5) Set 4-digit PIN. Registration is free. You can then deposit, send, and receive money up to K50,000 daily."
+  },
+  {
+    "prompt": "Perekani malangizo a ndalama ku Malawi: Njira yolembetsa TNM Mpamba?",
+    "completion": " Kulembetsa TNM Mpamba: 1) Pitani ku TNM service center kapena wogulitsa wovomerezeka 2) Perekani Chiphaso 3) Dzuzani fomu yolembetsa 4) Pangitsani kuti SIM card yanu ikwezedwe 5) Ikani PIN ya manambala 4. Kulembetsa ndi kwaulere. Kenako mungaipeze, kutumiza, ndi kupeza ndalama mpaka K50,000 pa tsiku."
+  },
+  {
+    "prompt": "Provide financial advice for Malawi: How to create family budget in Malawi?",
+    "completion": " Creating family budget: 1) List all income sources 2) Track expenses for one month 3) Categorize spending (food, transport, school, utilities) 4) Set limits for each category 5) Save 10% first before spending 6) Review budget monthly. Typical Malawian family spends: 50% food, 20% housing, 15% education, 10% transport, 5% savings."
+  },
+  {
+    "prompt": "Perekani malangizo a ndalama ku Malawi: Kupanga budget ya banja ku Malawi?",
+    "completion": " Kupanga budget ya banja: 1) Lembani njira zonse zopezera 2) Yang'anani zogulitsa kwa mwezi umodzi 3) Gawanani magawo (chakudya, mayendedwe, maphunziro, zida) 4) Ikani malire pa gawo lililonse 5) Sungani 10% koyamba musanagwiritse ntchito 6) Yang'anani budget pa mwezi. Banja lachibadwo la Malawi limagwiritsa: 50% chakudya, 20% nyumba, 15% maphunziro, 10% mayendedwe, 5% kusunga."
+  },
+  {
+    "prompt": "Provide financial advice for Malawi: Safe investments for beginners in Malawi?",
+    "completion": " Safe beginner investments: 1) Bank fixed deposits (8-12% annual) 2) Treasury bills through banks 3) SACCO shares 4) Mobile money savings 5) Small retail business. Avoid get-rich-quick schemes. Start with K10,000-K50,000 and learn gradually."
+  },
+  {
+    "prompt": "Perekani malangizo a ndalama ku Malawi: Zogulira zotetezeka zoyambirira ku Malawi?",
+    "completion": " Zogulira zotetezeka zoyambirira: 1) Ndalama zokhazikika za banki (8-12% pa chaka) 2) Ma Treasury bill kudzera m'mabanki 3) Ma share a SACCO 4) Kusunga ndalama zam'manja 5) Bizinesi yaching'ono ya malonda. Pewani njira zopezera mwamsanga. Yambani ndi K10,000-K50,000 ndikuphunzira pang'onopang'ono."
+  },
+  {
+    "prompt": "Provide detailed financial advice: I earn 150,000 MWK monthly with family of 4. How to budget for food, school fees, rent, and savings?",
+    "completion": " With K150,000 monthly for family of 4: 1) Food: K75,000 (50%) - buy in bulk, local markets 2) Rent: K30,000 (20%) - consider cheaper areas 3) School fees: K22,500 (15%) - pay termly for discounts 4) Transport: K15,000 (10%) - use minibuses 5) Savings: K7,500 (5%) - start with mobile money. Track expenses in notebook."
+  },
+  {
+    "prompt": "Provide detailed financial advice: Want to start small business with K200,000 capital. Which business is good and how to get loan for expansion?",
+    "completion": " Good businesses with K200,000: 1) Phone charging/airtime sales 2) Small grocery shop 3) Vegetable selling 4) Tailoring shop. For expansion loan: Prepare business records, get business registration, approach microfinance like MRFC or PRIDE Malawi. They typically lend 2-3 times your capital if business is profitable."
+  },
+  {
+    "prompt": "Give me financial advice for Malawi: How to open a bank account in Malawi?",
+    "completion": " To open a bank account in Malawi, visit any bank branch with your National ID, proof of residence, and passport photos. Most banks require minimum deposit of K5,000. Popular banks include National Bank of Malawi, Standard Bank, NBS Bank, and FDH Bank."
+  },
+  {
+    "prompt": "I need financial help in Malawi: How to open a bank account in Malawi?",
+    "completion": " To open a bank account in Malawi, visit any bank branch with your National ID, proof of residence, and passport photos. Most banks require minimum deposit of K5,000. Popular banks include National Bank of Malawi, Standard Bank, NBS Bank, and FDH Bank."
+  },
+  {
+    "prompt": "Malawi financial question: How to open a bank account in Malawi?",
+    "completion": " To open a bank account in Malawi, visit any bank branch with your National ID, proof of residence, and passport photos. Most banks require minimum deposit of K5,000. Popular banks include National Bank of Malawi, Standard Bank, NBS Bank, and FDH Bank."
+  },
+  {
+    "prompt": "Can you advise on this Malawi financial matter: How to open a bank account in Malawi?",
+    "completion": " To open a bank account in Malawi, visit any bank branch with your National ID, proof of residence, and passport photos. Most banks require minimum deposit of K5,000. Popular banks include National Bank of Malawi, Standard Bank, NBS Bank, and FDH Bank."
+  },
+  {
+    "prompt": "Ndikufuna malangizo a ndalama ku Malawi: Kuti mutsegule akaunti ya banki ku Malawi?",
+    "completion": " Kuti mutsegule akaunti ya banki ku Malawi, pitani ku banki iliyonse ndi Chiphaso chanu, umboni wa kukhalako, ndi zithunzi za pasipoti. Mabanki ambiri amafuna ndalama zoyambira za K5,000. Mabanki ofalawa ndi National Bank of Malawi, Standard Bank, NBS Bank, ndi FDH Bank."
+  },
+  {
+    "prompt": "Funso langa la ndalama ku Malawi: Kuti mutsegule akaunti ya banki ku Malawi?",
+    "completion": " Kuti mutsegule akaunti ya banki ku Malawi, pitani ku banki iliyonse ndi Chiphaso chanu, umboni wa kukhalako, ndi zithunzi za pasipoti. Mabanki ambiri amafuna ndalama zoyambira za K5,000. Mabanki ofalawa ndi National Bank of Malawi, Standard Bank, NBS Bank, ndi FDH Bank."
+  },
+  {
+    "prompt": "Muthandiza bwanji pa ndalama ku Malawi: Kuti mutsegule akaunti ya banki ku Malawi?",
+    "completion": " Kuti mutsegule akaunti ya banki ku Malawi, pitani ku banki iliyonse ndi Chiphaso chanu, umboni wa kukhalako, ndi zithunzi za pasipoti. Mabanki ambiri amafuna ndalama zoyambira za K5,000. Mabanki ofalawa ndi National Bank of Malawi, Standard Bank, NBS Bank, ndi FDH Bank."
+  },
+  {
+    "prompt": "Ndingapeze bwanji malangizo a ndalama: Kuti mutsegule akaunti ya banki ku Malawi?",
+    "completion": " Kuti mutsegule akaunti ya banki ku Malawi, pitani ku banki iliyonse ndi Chiphaso chanu, umboni wa kukhalako, ndi zithunzi za pasipoti. Mabanki ambiri amafuna ndalama zoyambira za K5,000. Mabanki ofalawa ndi National Bank of Malawi, Standard Bank, NBS Bank, ndi FDH Bank."
+  },
+  {
+    "prompt": "Give me financial advice for Malawi: What documents needed for bank account?",
+    "completion": " You need: 1) National ID or passport 2) Proof of address (utility bill or tenancy agreement) 3) Two passport photos 4) Minimum deposit amount 5) Tax PIN number from MRA."
+  },
+  {
+    "prompt": "I need financial help in Malawi: What documents needed for bank account?",
+    "completion": " You need: 1) National ID or passport 2) Proof of address (utility bill or tenancy agreement) 3) Two passport photos 4) Minimum deposit amount 5) Tax PIN number from MRA."
+  },
+  {
+    "prompt": "Malawi financial question: What documents needed for bank account?",
+    "completion": " You need: 1) National ID or passport 2) Proof of address (utility bill or tenancy agreement) 3) Two passport photos 4) Minimum deposit amount 5) Tax PIN number from MRA."
+  },
+  {
+    "prompt": "Can you advise on this Malawi financial matter: What documents needed for bank account?",
+    "completion": " You need: 1) National ID or passport 2) Proof of address (utility bill or tenancy agreement) 3) Two passport photos 4) Minimum deposit amount 5) Tax PIN number from MRA."
+  },
+  {
+    "prompt": "Ndikufuna malangizo a ndalama ku Malawi: Zolemba zotani zomwe zimafunika pa akaunti ya banki?",
+    "completion": " Mufunika: 1) Chiphaso kapena pasipoti 2) Umboni wa adilesi (bill ya madzi kapena magetsi) 3) Zithunzi ziwiri za pasipoti 4) Ndalama zoyambira 5) Nambala ya PIN ya msonkho kuchokera ku MRA."
+  },
+  {
+    "prompt": "Funso langa la ndalama ku Malawi: Zolemba zotani zomwe zimafunika pa akaunti ya banki?",
+    "completion": " Mufunika: 1) Chiphaso kapena pasipoti 2) Umboni wa adilesi (bill ya madzi kapena magetsi) 3) Zithunzi ziwiri za pasipoti 4) Ndalama zoyambira 5) Nambala ya PIN ya msonkho kuchokera ku MRA."
+  },
+  {
+    "prompt": "Muthandiza bwanji pa ndalama ku Malawi: Zolemba zotani zomwe zimafunika pa akaunti ya banki?",
+    "completion": " Mufunika: 1) Chiphaso kapena pasipoti 2) Umboni wa adilesi (bill ya madzi kapena magetsi) 3) Zithunzi ziwiri za pasipoti 4) Ndalama zoyambira 5) Nambala ya PIN ya msonkho kuchokera ku MRA."
+  },
+  {
+    "prompt": "Ndingapeze bwanji malangizo a ndalama: Zolemba zotani zomwe zimafunika pa akaunti ya banki?",
+    "completion": " Mufunika: 1) Chiphaso kapena pasipoti 2) Umboni wa adilesi (bill ya madzi kapena magetsi) 3) Zithunzi ziwiri za pasipoti 4) Ndalama zoyambira 5) Nambala ya PIN ya msonkho kuchokera ku MRA."
+  },
+  {
+    "prompt": "Give me financial advice for Malawi: Best ways to save money in Malawi?",
+    "completion": " Good saving methods: 1) Mobile money (Airtel Money, TNM Mpamba) 2) Bank savings accounts 3) SACCOs (Savings and Credit Cooperatives) 4) Village banking groups 5) Fixed deposits in banks. Start with small regular amounts like K1,000 weekly."
+  },
+  {
+    "prompt": "I need financial help in Malawi: Best ways to save money in Malawi?",
+    "completion": " Good saving methods: 1) Mobile money (Airtel Money, TNM Mpamba) 2) Bank savings accounts 3) SACCOs (Savings and Credit Cooperatives) 4) Village banking groups 5) Fixed deposits in banks. Start with small regular amounts like K1,000 weekly."
+  },
+  {
+    "prompt": "Malawi financial question: Best ways to save money in Malawi?",
+    "completion": " Good saving methods: 1) Mobile money (Airtel Money, TNM Mpamba) 2) Bank savings accounts 3) SACCOs (Savings and Credit Cooperatives) 4) Village banking groups 5) Fixed deposits in banks. Start with small regular amounts like K1,000 weekly."
+  },
+  {
+    "prompt": "Can you advise on this Malawi financial matter: Best ways to save money in Malawi?",
+    "completion": " Good saving methods: 1) Mobile money (Airtel Money, TNM Mpamba) 2) Bank savings accounts 3) SACCOs (Savings and Credit Cooperatives) 4) Village banking groups 5) Fixed deposits in banks. Start with small regular amounts like K1,000 weekly."
+  },
+  {
+    "prompt": "Ndikufuna malangizo a ndalama ku Malawi: Njira zabwino zosungira ndalama ku Malawi?",
+    "completion": " Njira zabwino zosungira: 1) Ndalama zam'manja (Airtel Money, TNM Mpamba) 2) Maakaunti osungira a mabanki 3) SACCOs 4) Magulu a banki ya mudzi 5) Ndalama zokhazikika m'mabanki. Yambani ndi ndalama zochepa monga K1,000 pa sabata."
+  },
+  {
+    "prompt": "Funso langa la ndalama ku Malawi: Njira zabwino zosungira ndalama ku Malawi?",
+    "completion": " Njira zabwino zosungira: 1) Ndalama zam'manja (Airtel Money, TNM Mpamba) 2) Maakaunti osungira a mabanki 3) SACCOs 4) Magulu a banki ya mudzi 5) Ndalama zokhazikika m'mabanki. Yambani ndi ndalama zochepa monga K1,000 pa sabata."
+  },
+  {
+    "prompt": "Muthandiza bwanji pa ndalama ku Malawi: Njira zabwino zosungira ndalama ku Malawi?",
+    "completion": " Njira zabwino zosungira: 1) Ndalama zam'manja (Airtel Money, TNM Mpamba) 2) Maakaunti osungira a mabanki 3) SACCOs 4) Magulu a banki ya mudzi 5) Ndalama zokhazikika m'mabanki. Yambani ndi ndalama zochepa monga K1,000 pa sabata."
+  },
+  {
+    "prompt": "Ndingapeze bwanji malangizo a ndalama: Njira zabwino zosungira ndalama ku Malawi?",
+    "completion": " Njira zabwino zosungira: 1) Ndalama zam'manja (Airtel Money, TNM Mpamba) 2) Maakaunti osungira a mabanki 3) SACCOs 4) Magulu a banki ya mudzi 5) Ndalama zokhazikika m'mabanki. Yambani ndi ndalama zochepa monga K1,000 pa sabata."
+  },
+  {
+    "prompt": "Give me financial advice for Malawi: How to save with mobile money?",
+    "completion": " To save with mobile money: 1) Register with Airtel Money or TNM Mpamba 2) Set savings goals in your mind 3) Transfer small amounts daily or weekly 4) Use 'Save as you transact' features 5) Avoid unnecessary withdrawals. Mobile money is safe and convenient for small savings."
+  },
+  {
+    "prompt": "I need financial help in Malawi: How to save with mobile money?",
+    "completion": " To save with mobile money: 1) Register with Airtel Money or TNM Mpamba 2) Set savings goals in your mind 3) Transfer small amounts daily or weekly 4) Use 'Save as you transact' features 5) Avoid unnecessary withdrawals. Mobile money is safe and convenient for small savings."
+  },
+  {
+    "prompt": "Malawi financial question: How to save with mobile money?",
+    "completion": " To save with mobile money: 1) Register with Airtel Money or TNM Mpamba 2) Set savings goals in your mind 3) Transfer small amounts daily or weekly 4) Use 'Save as you transact' features 5) Avoid unnecessary withdrawals. Mobile money is safe and convenient for small savings."
+  },
+  {
+    "prompt": "Can you advise on this Malawi financial matter: How to save with mobile money?",
+    "completion": " To save with mobile money: 1) Register with Airtel Money or TNM Mpamba 2) Set savings goals in your mind 3) Transfer small amounts daily or weekly 4) Use 'Save as you transact' features 5) Avoid unnecessary withdrawals. Mobile money is safe and convenient for small savings."
+  },
+  {
+    "prompt": "Ndikufuna malangizo a ndalama ku Malawi: Kusunga ndalama pogwiritsa ntchito ndalama zam'manja?",
+    "completion": " Kusunga ndi ndalama zam'manja: 1) Lembetsani ndi Airtel Money kapena TNM Mpamba 2) Ikani zolinga zosungira 3) Tumizani ndalama zochepa tsiku lililonse kapena sabata 4) Gwiritsani ntchito ma feature 'Sunga pomwe ukugwira ntchito' 5) Pewani kutulutsa mosafunika. Ndalama zam'manja ndi zodzitetezera ndi zabwino pa kusunga kochepa."
+  },
+  {
+    "prompt": "Funso langa la ndalama ku Malawi: Kusunga ndalama pogwiritsa ntchito ndalama zam'manja?",
+    "completion": " Kusunga ndi ndalama zam'manja: 1) Lembetsani ndi Airtel Money kapena TNM Mpamba 2) Ikani zolinga zosungira 3) Tumizani ndalama zochepa tsiku lililonse kapena sabata 4) Gwiritsani ntchito ma feature 'Sunga pomwe ukugwira ntchito' 5) Pewani kutulutsa mosafunika. Ndalama zam'manja ndi zodzitetezera ndi zabwino pa kusunga kochepa."
+  },
+  {
+    "prompt": "Muthandiza bwanji pa ndalama ku Malawi: Kusunga ndalama pogwiritsa ntchito ndalama zam'manja?",
+    "completion": " Kusunga ndi ndalama zam'manja: 1) Lembetsani ndi Airtel Money kapena TNM Mpamba 2) Ikani zolinga zosungira 3) Tumizani ndalama zochepa tsiku lililonse kapena sabata 4) Gwiritsani ntchito ma feature 'Sunga pomwe ukugwira ntchito' 5) Pewani kutulutsa mosafunika. Ndalama zam'manja ndi zodzitetezera ndi zabwino pa kusunga kochepa."
+  },
+  {
+    "prompt": "Ndingapeze bwanji malangizo a ndalama: Kusunga ndalama pogwiritsa ntchito ndalama zam'manja?",
+    "completion": " Kusunga ndi ndalama zam'manja: 1) Lembetsani ndi Airtel Money kapena TNM Mpamba 2) Ikani zolinga zosungira 3) Tumizani ndalama zochepa tsiku lililonse kapena sabata 4) Gwiritsani ntchito ma feature 'Sunga pomwe ukugwira ntchito' 5) Pewani kutulutsa mosafunika. Ndalama zam'manja ndi zodzitetezera ndi zabwino pa kusunga kochepa."
+  },
+  {
+    "prompt": "Give me financial advice for Malawi: How to get small business loan in Malawi?",
+    "completion": " For small business loans: 1) Prepare business plan 2) Have bank statements 3) Provide collateral if possible 4) Good credit history helps. Options: MRFC, NECORD, commercial banks, microfinance like PRIDE Malawi. Interest rates vary from 15-30% annually."
+  },
+  {
+    "prompt": "I need financial help in Malawi: How to get small business loan in Malawi?",
+    "completion": " For small business loans: 1) Prepare business plan 2) Have bank statements 3) Provide collateral if possible 4) Good credit history helps. Options: MRFC, NECORD, commercial banks, microfinance like PRIDE Malawi. Interest rates vary from 15-30% annually."
+  },
+  {
+    "prompt": "Malawi financial question: How to get small business loan in Malawi?",
+    "completion": " For small business loans: 1) Prepare business plan 2) Have bank statements 3) Provide collateral if possible 4) Good credit history helps. Options: MRFC, NECORD, commercial banks, microfinance like PRIDE Malawi. Interest rates vary from 15-30% annually."
+  },
+  {
+    "prompt": "Can you advise on this Malawi financial matter: How to get small business loan in Malawi?",
+    "completion": " For small business loans: 1) Prepare business plan 2) Have bank statements 3) Provide collateral if possible 4) Good credit history helps. Options: MRFC, NECORD, commercial banks, microfinance like PRIDE Malawi. Interest rates vary from 15-30% annually."
+  },
+  {
+    "prompt": "Ndikufuna malangizo a ndalama ku Malawi: Kuti mupeze ngongole ya bizinesi yaching'ono?",
+    "completion": " Pa ngongole ya bizinesi yaching'ono: 1) Konzani plan ya bizinesi 2) Khalani ndi ma statement a banki 3) Perekani chowoloka ngati mungathe 4) Mbiri yabwino ya ngongole imathandiza. Njira: MRFC, NECORD, mabanki, microfinance monga PRIDE Malawi. Mitengo ya ngongole imasiyana kuchokera 15-30% pa chaka."
+  },
+  {
+    "prompt": "Funso langa la ndalama ku Malawi: Kuti mupeze ngongole ya bizinesi yaching'ono?",
+    "completion": " Pa ngongole ya bizinesi yaching'ono: 1) Konzani plan ya bizinesi 2) Khalani ndi ma statement a banki 3) Perekani chowoloka ngati mungathe 4) Mbiri yabwino ya ngongole imathandiza. Njira: MRFC, NECORD, mabanki, microfinance monga PRIDE Malawi. Mitengo ya ngongole imasiyana kuchokera 15-30% pa chaka."
+  },
+  {
+    "prompt": "Muthandiza bwanji pa ndalama ku Malawi: Kuti mupeze ngongole ya bizinesi yaching'ono?",
+    "completion": " Pa ngongole ya bizinesi yaching'ono: 1) Konzani plan ya bizinesi 2) Khalani ndi ma statement a banki 3) Perekani chowoloka ngati mungathe 4) Mbiri yabwino ya ngongole imathandiza. Njira: MRFC, NECORD, mabanki, microfinance monga PRIDE Malawi. Mitengo ya ngongole imasiyana kuchokera 15-30% pa chaka."
+  },
+  {
+    "prompt": "Ndingapeze bwanji malangizo a ndalama: Kuti mupeze ngongole ya bizinesi yaching'ono?",
+    "completion": " Pa ngongole ya bizinesi yaching'ono: 1) Konzani plan ya bizinesi 2) Khalani ndi ma statement a banki 3) Perekani chowoloka ngati mungathe 4) Mbiri yabwino ya ngongole imathandiza. Njira: MRFC, NECORD, mabanki, microfinance monga PRIDE Malawi. Mitengo ya ngongole imasiyana kuchokera 15-30% pa chaka."
+  },
+  {
+    "prompt": "Give me financial advice for Malawi: Requirements for personal loan?",
+    "completion": " Personal loan requirements: 1) Steady income source 2) National ID 3) Bank statements (3-6 months) 4) Employment confirmation 5) Good credit history. Loan amounts typically 2-3 times monthly salary. Compare banks for best rates."
+  },
+  {
+    "prompt": "I need financial help in Malawi: Requirements for personal loan?",
+    "completion": " Personal loan requirements: 1) Steady income source 2) National ID 3) Bank statements (3-6 months) 4) Employment confirmation 5) Good credit history. Loan amounts typically 2-3 times monthly salary. Compare banks for best rates."
+  },
+  {
+    "prompt": "Malawi financial question: Requirements for personal loan?",
+    "completion": " Personal loan requirements: 1) Steady income source 2) National ID 3) Bank statements (3-6 months) 4) Employment confirmation 5) Good credit history. Loan amounts typically 2-3 times monthly salary. Compare banks for best rates."
+  },
+  {
+    "prompt": "Can you advise on this Malawi financial matter: Requirements for personal loan?",
+    "completion": " Personal loan requirements: 1) Steady income source 2) National ID 3) Bank statements (3-6 months) 4) Employment confirmation 5) Good credit history. Loan amounts typically 2-3 times monthly salary. Compare banks for best rates."
+  },
+  {
+    "prompt": "Ndikufuna malangizo a ndalama ku Malawi: Zofunika pa ngongole ya munthu?",
+    "completion": " Zofunika pa ngongole ya munthu: 1) Njira yokhazikika yapezeko 2) Chiphaso 3) Ma statement a banki (miyezi 3-6) 4) Chitsimikizo cha ntchito 5) Mbiri yabwino ya ngongole. Ndalama za ngongole nthawi zambiri 2-3 nthawi za moyo wamwezi. Yang'anani mabanki pa mitengo yabwino."
+  },
+  {
+    "prompt": "Funso langa la ndalama ku Malawi: Zofunika pa ngongole ya munthu?",
+    "completion": " Zofunika pa ngongole ya munthu: 1) Njira yokhazikika yapezeko 2) Chiphaso 3) Ma statement a banki (miyezi 3-6) 4) Chitsimikizo cha ntchito 5) Mbiri yabwino ya ngongole. Ndalama za ngongole nthawi zambiri 2-3 nthawi za moyo wamwezi. Yang'anani mabanki pa mitengo yabwino."
+  },
+  {
+    "prompt": "Muthandiza bwanji pa ndalama ku Malawi: Zofunika pa ngongole ya munthu?",
+    "completion": " Zofunika pa ngongole ya munthu: 1) Njira yokhazikika yapezeko 2) Chiphaso 3) Ma statement a banki (miyezi 3-6) 4) Chitsimikizo cha ntchito 5) Mbiri yabwino ya ngongole. Ndalama za ngongole nthawi zambiri 2-3 nthawi za moyo wamwezi. Yang'anani mabanki pa mitengo yabwino."
+  },
+  {
+    "prompt": "Ndingapeze bwanji malangizo a ndalama: Zofunika pa ngongole ya munthu?",
+    "completion": " Zofunika pa ngongole ya munthu: 1) Njira yokhazikika yapezeko 2) Chiphaso 3) Ma statement a banki (miyezi 3-6) 4) Chitsimikizo cha ntchito 5) Mbiri yabwino ya ngongole. Ndalama za ngongole nthawi zambiri 2-3 nthawi za moyo wamwezi. Yang'anani mabanki pa mitengo yabwino."
+  },
+  {
+    "prompt": "Give me financial advice for Malawi: How does Airtel Money work?",
+    "completion": " Airtel Money works by: 1) Register at Airtel agent with National ID 2) Deposit money into your mobile wallet 3) Send money to any Airtel number 4) Pay bills and buy airtime 5) Withdraw cash at agents. Transaction fees: Sending K1,000 costs about K30, maximum transaction is K50,000 per day."
+  },
+  {
+    "prompt": "I need financial help in Malawi: How does Airtel Money work?",
+    "completion": " Airtel Money works by: 1) Register at Airtel agent with National ID 2) Deposit money into your mobile wallet 3) Send money to any Airtel number 4) Pay bills and buy airtime 5) Withdraw cash at agents. Transaction fees: Sending K1,000 costs about K30, maximum transaction is K50,000 per day."
+  },
+  {
+    "prompt": "Malawi financial question: How does Airtel Money work?",
+    "completion": " Airtel Money works by: 1) Register at Airtel agent with National ID 2) Deposit money into your mobile wallet 3) Send money to any Airtel number 4) Pay bills and buy airtime 5) Withdraw cash at agents. Transaction fees: Sending K1,000 costs about K30, maximum transaction is K50,000 per day."
+  },
+  {
+    "prompt": "Can you advise on this Malawi financial matter: How does Airtel Money work?",
+    "completion": " Airtel Money works by: 1) Register at Airtel agent with National ID 2) Deposit money into your mobile wallet 3) Send money to any Airtel number 4) Pay bills and buy airtime 5) Withdraw cash at agents. Transaction fees: Sending K1,000 costs about K30, maximum transaction is K50,000 per day."
+  },
+  {
+    "prompt": "Ndikufuna malangizo a ndalama ku Malawi: Airtel Money imagwira ntchito bwanji?",
+    "completion": " Airtel Money imagwira ntchito motere: 1) Lembetsani ku wogulitsa Airtel ndi Chiphaso 2) Ikani ndalama mu walete yanu yam'manja 3) Tumizani ndalama kwa nambala iliyonse ya Airtel 4) Lipirani mabill ndi kugula airtime 5) Tulutsani ndalama ku ogulitsa. Ndalama zotumizira: Kutumiza K1,000 kumafuna K30, kutumiza kwambiri ndi K50,000 pa tsiku."
+  },
+  {
+    "prompt": "Funso langa la ndalama ku Malawi: Airtel Money imagwira ntchito bwanji?",
+    "completion": " Airtel Money imagwira ntchito motere: 1) Lembetsani ku wogulitsa Airtel ndi Chiphaso 2) Ikani ndalama mu walete yanu yam'manja 3) Tumizani ndalama kwa nambala iliyonse ya Airtel 4) Lipirani mabill ndi kugula airtime 5) Tulutsani ndalama ku ogulitsa. Ndalama zotumizira: Kutumiza K1,000 kumafuna K30, kutumiza kwambiri ndi K50,000 pa tsiku."
+  },
+  {
+    "prompt": "Muthandiza bwanji pa ndalama ku Malawi: Airtel Money imagwira ntchito bwanji?",
+    "completion": " Airtel Money imagwira ntchito motere: 1) Lembetsani ku wogulitsa Airtel ndi Chiphaso 2) Ikani ndalama mu walete yanu yam'manja 3) Tumizani ndalama kwa nambala iliyonse ya Airtel 4) Lipirani mabill ndi kugula airtime 5) Tulutsani ndalama ku ogulitsa. Ndalama zotumizira: Kutumiza K1,000 kumafuna K30, kutumiza kwambiri ndi K50,000 pa tsiku."
+  },
+  {
+    "prompt": "Ndingapeze bwanji malangizo a ndalama: Airtel Money imagwira ntchito bwanji?",
+    "completion": " Airtel Money imagwira ntchito motere: 1) Lembetsani ku wogulitsa Airtel ndi Chiphaso 2) Ikani ndalama mu walete yanu yam'manja 3) Tumizani ndalama kwa nambala iliyonse ya Airtel 4) Lipirani mabill ndi kugula airtime 5) Tulutsani ndalama ku ogulitsa. Ndalama zotumizira: Kutumiza K1,000 kumafuna K30, kutumiza kwambiri ndi K50,000 pa tsiku."
+  },
+  {
+    "prompt": "Give me financial advice for Malawi: TNM Mpamba registration process?",
+    "completion": " To register for TNM Mpamba: 1) Visit TNM service center or authorized agent 2) Provide National ID 3) Fill registration form 4) Get your SIM card upgraded 5) Set 4-digit PIN. Registration is free. You can then deposit, send, and receive money up to K50,000 daily."
+  },
+  {
+    "prompt": "I need financial help in Malawi: TNM Mpamba registration process?",
+    "completion": " To register for TNM Mpamba: 1) Visit TNM service center or authorized agent 2) Provide National ID 3) Fill registration form 4) Get your SIM card upgraded 5) Set 4-digit PIN. Registration is free. You can then deposit, send, and receive money up to K50,000 daily."
+  },
+  {
+    "prompt": "Malawi financial question: TNM Mpamba registration process?",
+    "completion": " To register for TNM Mpamba: 1) Visit TNM service center or authorized agent 2) Provide National ID 3) Fill registration form 4) Get your SIM card upgraded 5) Set 4-digit PIN. Registration is free. You can then deposit, send, and receive money up to K50,000 daily."
+  },
+  {
+    "prompt": "Can you advise on this Malawi financial matter: TNM Mpamba registration process?",
+    "completion": " To register for TNM Mpamba: 1) Visit TNM service center or authorized agent 2) Provide National ID 3) Fill registration form 4) Get your SIM card upgraded 5) Set 4-digit PIN. Registration is free. You can then deposit, send, and receive money up to K50,000 daily."
+  },
+  {
+    "prompt": "Ndikufuna malangizo a ndalama ku Malawi: Njira yolembetsa TNM Mpamba?",
+    "completion": " Kulembetsa TNM Mpamba: 1) Pitani ku TNM service center kapena wogulitsa wovomerezeka 2) Perekani Chiphaso 3) Dzuzani fomu yolembetsa 4) Pangitsani kuti SIM card yanu ikwezedwe 5) Ikani PIN ya manambala 4. Kulembetsa ndi kwaulere. Kenako mungaipeze, kutumiza, ndi kupeza ndalama mpaka K50,000 pa tsiku."
+  },
+  {
+    "prompt": "Funso langa la ndalama ku Malawi: Njira yolembetsa TNM Mpamba?",
+    "completion": " Kulembetsa TNM Mpamba: 1) Pitani ku TNM service center kapena wogulitsa wovomerezeka 2) Perekani Chiphaso 3) Dzuzani fomu yolembetsa 4) Pangitsani kuti SIM card yanu ikwezedwe 5) Ikani PIN ya manambala 4. Kulembetsa ndi kwaulere. Kenako mungaipeze, kutumiza, ndi kupeza ndalama mpaka K50,000 pa tsiku."
+  },
+  {
+    "prompt": "Muthandiza bwanji pa ndalama ku Malawi: Njira yolembetsa TNM Mpamba?",
+    "completion": " Kulembetsa TNM Mpamba: 1) Pitani ku TNM service center kapena wogulitsa wovomerezeka 2) Perekani Chiphaso 3) Dzuzani fomu yolembetsa 4) Pangitsani kuti SIM card yanu ikwezedwe 5) Ikani PIN ya manambala 4. Kulembetsa ndi kwaulere. Kenako mungaipeze, kutumiza, ndi kupeza ndalama mpaka K50,000 pa tsiku."
+  },
+  {
+    "prompt": "Ndingapeze bwanji malangizo a ndalama: Njira yolembetsa TNM Mpamba?",
+    "completion": " Kulembetsa TNM Mpamba: 1) Pitani ku TNM service center kapena wogulitsa wovomerezeka 2) Perekani Chiphaso 3) Dzuzani fomu yolembetsa 4) Pangitsani kuti SIM card yanu ikwezedwe 5) Ikani PIN ya manambala 4. Kulembetsa ndi kwaulere. Kenako mungaipeze, kutumiza, ndi kupeza ndalama mpaka K50,000 pa tsiku."
+  },
+  {
+    "prompt": "Give me financial advice for Malawi: How to create family budget in Malawi?",
+    "completion": " Creating family budget: 1) List all income sources 2) Track expenses for one month 3) Categorize spending (food, transport, school, utilities) 4) Set limits for each category 5) Save 10% first before spending 6) Review budget monthly. Typical Malawian family spends: 50% food, 20% housing, 15% education, 10% transport, 5% savings."
+  },
+  {
+    "prompt": "I need financial help in Malawi: How to create family budget in Malawi?",
+    "completion": " Creating family budget: 1) List all income sources 2) Track expenses for one month 3) Categorize spending (food, transport, school, utilities) 4) Set limits for each category 5) Save 10% first before spending 6) Review budget monthly. Typical Malawian family spends: 50% food, 20% housing, 15% education, 10% transport, 5% savings."
+  },
+  {
+    "prompt": "Malawi financial question: How to create family budget in Malawi?",
+    "completion": " Creating family budget: 1) List all income sources 2) Track expenses for one month 3) Categorize spending (food, transport, school, utilities) 4) Set limits for each category 5) Save 10% first before spending 6) Review budget monthly. Typical Malawian family spends: 50% food, 20% housing, 15% education, 10% transport, 5% savings."
+  },
+  {
+    "prompt": "Can you advise on this Malawi financial matter: How to create family budget in Malawi?",
+    "completion": " Creating family budget: 1) List all income sources 2) Track expenses for one month 3) Categorize spending (food, transport, school, utilities) 4) Set limits for each category 5) Save 10% first before spending 6) Review budget monthly. Typical Malawian family spends: 50% food, 20% housing, 15% education, 10% transport, 5% savings."
+  },
+  {
+    "prompt": "Ndikufuna malangizo a ndalama ku Malawi: Kupanga budget ya banja ku Malawi?",
+    "completion": " Kupanga budget ya banja: 1) Lembani njira zonse zopezera 2) Yang'anani zogulitsa kwa mwezi umodzi 3) Gawanani magawo (chakudya, mayendedwe, maphunziro, zida) 4) Ikani malire pa gawo lililonse 5) Sungani 10% koyamba musanagwiritse ntchito 6) Yang'anani budget pa mwezi. Banja lachibadwo la Malawi limagwiritsa: 50% chakudya, 20% nyumba, 15% maphunziro, 10% mayendedwe, 5% kusunga."
+  },
+  {
+    "prompt": "Funso langa la ndalama ku Malawi: Kupanga budget ya banja ku Malawi?",
+    "completion": " Kupanga budget ya banja: 1) Lembani njira zonse zopezera 2) Yang'anani zogulitsa kwa mwezi umodzi 3) Gawanani magawo (chakudya, mayendedwe, maphunziro, zida) 4) Ikani malire pa gawo lililonse 5) Sungani 10% koyamba musanagwiritse ntchito 6) Yang'anani budget pa mwezi. Banja lachibadwo la Malawi limagwiritsa: 50% chakudya, 20% nyumba, 15% maphunziro, 10% mayendedwe, 5% kusunga."
+  },
+  {
+    "prompt": "Muthandiza bwanji pa ndalama ku Malawi: Kupanga budget ya banja ku Malawi?",
+    "completion": " Kupanga budget ya banja: 1) Lembani njira zonse zopezera 2) Yang'anani zogulitsa kwa mwezi umodzi 3) Gawanani magawo (chakudya, mayendedwe, maphunziro, zida) 4) Ikani malire pa gawo lililonse 5) Sungani 10% koyamba musanagwiritse ntchito 6) Yang'anani budget pa mwezi. Banja lachibadwo la Malawi limagwiritsa: 50% chakudya, 20% nyumba, 15% maphunziro, 10% mayendedwe, 5% kusunga."
+  },
+  {
+    "prompt": "Ndingapeze bwanji malangizo a ndalama: Kupanga budget ya banja ku Malawi?",
+    "completion": " Kupanga budget ya banja: 1) Lembani njira zonse zopezera 2) Yang'anani zogulitsa kwa mwezi umodzi 3) Gawanani magawo (chakudya, mayendedwe, maphunziro, zida) 4) Ikani malire pa gawo lililonse 5) Sungani 10% koyamba musanagwiritse ntchito 6) Yang'anani budget pa mwezi. Banja lachibadwo la Malawi limagwiritsa: 50% chakudya, 20% nyumba, 15% maphunziro, 10% mayendedwe, 5% kusunga."
+  },
+  {
+    "prompt": "Give me financial advice for Malawi: Safe investments for beginners in Malawi?",
+    "completion": " Safe beginner investments: 1) Bank fixed deposits (8-12% annual) 2) Treasury bills through banks 3) SACCO shares 4) Mobile money savings 5) Small retail business. Avoid get-rich-quick schemes. Start with K10,000-K50,000 and learn gradually."
+  },
+  {
+    "prompt": "I need financial help in Malawi: Safe investments for beginners in Malawi?",
+    "completion": " Safe beginner investments: 1) Bank fixed deposits (8-12% annual) 2) Treasury bills through banks 3) SACCO shares 4) Mobile money savings 5) Small retail business. Avoid get-rich-quick schemes. Start with K10,000-K50,000 and learn gradually."
+  },
+  {
+    "prompt": "Malawi financial question: Safe investments for beginners in Malawi?",
+    "completion": " Safe beginner investments: 1) Bank fixed deposits (8-12% annual) 2) Treasury bills through banks 3) SACCO shares 4) Mobile money savings 5) Small retail business. Avoid get-rich-quick schemes. Start with K10,000-K50,000 and learn gradually."
+  },
+  {
+    "prompt": "Can you advise on this Malawi financial matter: Safe investments for beginners in Malawi?",
+    "completion": " Safe beginner investments: 1) Bank fixed deposits (8-12% annual) 2) Treasury bills through banks 3) SACCO shares 4) Mobile money savings 5) Small retail business. Avoid get-rich-quick schemes. Start with K10,000-K50,000 and learn gradually."
+  },
+  {
+    "prompt": "Ndikufuna malangizo a ndalama ku Malawi: Zogulira zotetezeka zoyambirira ku Malawi?",
+    "completion": " Zogulira zotetezeka zoyambirira: 1) Ndalama zokhazikika za banki (8-12% pa chaka) 2) Ma Treasury bill kudzera m'mabanki 3) Ma share a SACCO 4) Kusunga ndalama zam'manja 5) Bizinesi yaching'ono ya malonda. Pewani njira zopezera mwamsanga. Yambani ndi K10,000-K50,000 ndikuphunzira pang'onopang'ono."
+  },
+  {
+    "prompt": "Funso langa la ndalama ku Malawi: Zogulira zotetezeka zoyambirira ku Malawi?",
+    "completion": " Zogulira zotetezeka zoyambirira: 1) Ndalama zokhazikika za banki (8-12% pa chaka) 2) Ma Treasury bill kudzera m'mabanki 3) Ma share a SACCO 4) Kusunga ndalama zam'manja 5) Bizinesi yaching'ono ya malonda. Pewani njira zopezera mwamsanga. Yambani ndi K10,000-K50,000 ndikuphunzira pang'onopang'ono."
+  },
+  {
+    "prompt": "Muthandiza bwanji pa ndalama ku Malawi: Zogulira zotetezeka zoyambirira ku Malawi?",
+    "completion": " Zogulira zotetezeka zoyambirira: 1) Ndalama zokhazikika za banki (8-12% pa chaka) 2) Ma Treasury bill kudzera m'mabanki 3) Ma share a SACCO 4) Kusunga ndalama zam'manja 5) Bizinesi yaching'ono ya malonda. Pewani njira zopezera mwamsanga. Yambani ndi K10,000-K50,000 ndikuphunzira pang'onopang'ono."
+  },
+  {
+    "prompt": "Ndingapeze bwanji malangizo a ndalama: Zogulira zotetezeka zoyambirira ku Malawi?",
+    "completion": " Zogulira zotetezeka zoyambirira: 1) Ndalama zokhazikika za banki (8-12% pa chaka) 2) Ma Treasury bill kudzera m'mabanki 3) Ma share a SACCO 4) Kusunga ndalama zam'manja 5) Bizinesi yaching'ono ya malonda. Pewani njira zopezera mwamsanga. Yambani ndi K10,000-K50,000 ndikuphunzira pang'onopang'ono."
+  }
+]

@@ -1,0 +1,1332 @@
+[
+  {
+    "question": "Ndalama imene imagwiritsidwa ntchito ku Malawi ndi yotani?",
+    "answer": "Ndalama yomwe imagwiritsidwa ntchito ku Malawi ndi Kwacha ya Malawi (MWK).",
+    "language": "ny"
+  },
+  {
+    "question": "Banki ya Reserve ya Malawi imagwira ntchito yanji?",
+    "answer": "Banki ya Reserve ya Malawi imayang'anira ndalama ya dziko, ndondomeko za ndalama, ndi kukhazikika kwa zachuma.",
+    "language": "ny"
+  },
+  {
+    "question": "Mabanki ati amagwira ntchito ku Malawi?",
+    "answer": "Mabanki akulu aku Malawi ali ndi National Bank of Malawi, FDH Bank, Standard Bank, ndi NBS Bank.",
+    "language": "ny"
+  },
+  {
+    "question": "Ndalama zam'manja (mobile money) zimagwira ntchito bwanji ku Malawi?",
+    "answer": "Ndalama zam'manja zimapanga kuti ogwiritsa atumize, alandire, ndi kusunga ndalama pogwiritsa ntchito foni yam'manja kudzera kwa ogulitsa a Airtel Money kapena TNM Mpamba.",
+    "language": "ny"
+  },
+  {
+    "question": "Mtundu uti wa inishuarensi ulipo ku Malawi?",
+    "answer": "Zogulitsa za inishuarensi zomwe zimalembedwa ku Malawi zili ndi inishuarensi ya thanzi, ya umoyo, ya galimoto, ya katundu, ndi inishuarensi ya zachilimo.",
+    "language": "ny"
+  },
+  {
+    "question": "Ndingayambire bwanji ndondomeko yogulitsa?",
+    "answer": "Khazikitsani zolinga zanu za zachuma, yesani kuti mungathe kutenga njala yanji, sankhani njira zogulitsira, ndipo gulitsani nthawi zonse.",
+    "language": "ny"
+  },
+  {
+    "question": "Njira ziti zogulitsira zilipo ku Malawi?",
+    "answer": "Njira zogulitsira zili ndi maakaunti osungira, mabondi a boma, ma treasury bills (ndalama zogulitsidwa ndi boma), masheya pa Malawi Stock Exchange, ndi ma unit trust (gulu logulitsa).",
+    "language": "ny"
+  },
+  {
+    "question": "Ndingakonzekere bwanji kusiya ntchito ndikuwonetsetsa kuti ndili ndi ndalama zokwanira?",
+    "answer": "Konzani moyanga mwachangu posunga nthawi zonse, kugulitsa mwamachenjere, ndi kujowina mu ndondomeko ya penesi kuti muwonetsetse chitetezo cha zachuma cha nthawi yayitali.",
+    "language": "ny"
+  },
+  {
+    "question": "Njira yabwino yosungira ndalama za maphunziro a ana anga ndi yanji?",
+    "answer": "Mungakhazikitse ndondomeko yosungira maphunziro kapena kugula akaunti yosungira yokhazikika kuti musunge mpira kwa ana anu.",
+    "language": "ny"
+  },
+  {
+    "question": "Misonkho ndi chiyani ndipo timalipira chifukwa chiyani?",
+    "answer": "Misonkho ndi malipiro omwe amaphedwa kwa boma kuti ligwire ntchito za umoyo monga njira, masukulu, ndi zipatala.",
+    "language": "ny"
+  },
+  {
+    "question": "Mtundu uti wa misonkho umalipiridwa ku Malawi?",
+    "answer": "Misonkho yomalembedwa ku Malawi ili ndi misonkho ya mapeto (income tax), misonkho ya mtengo wogulidwa (VAT), misonkho ya malonda akunja (import duty), ndi misonkho ya makampani (corporate tax).",
+    "language": "ny"
+  },
+  {
+    "question": "Pensi ndi chiyani ndipo imagwira ntchito bwanji?",
+    "answer": "Pensi ndi ndondomeko yosungira kuti musike ntchito pomwe zowonjezera zimalipiridwa panthawi yamagulu ndipo zimatulutsidwa mukasiya ntchito.",
+    "language": "ny"
+  },
+  {
+    "question": "Ndingalembetsere bwanji mu ndondomeko ya pensi ku Malawi?",
+    "answer": "Mungalembetse kudzera kwa wogwira nawo ntchito kapena mwinithu kwa opanga pensi monga NICO Pension kapena Vanguard Life Assurance.",
+    "language": "ny"
+  },
+  {
+    "question": "Cholinga cha kudziwa za zachuma ndi chiyani?",
+    "answer": "Kudziwa za zachuma kumathandiza anthu kuchita zisankho zolondola za kusunga, kugulitsa, kukwereta, ndi kuyendetsa ndalama.",
+    "language": "ny"
+  },
+  {
+    "question": "Ndingayendetse bwanji bajeti yanga?",
+    "answer": "Yang'anani mapeto anu ndi malipiro anu, khazikitsani malire olipira, ndi kuyika kusunga panjira yoyamba kuti muyendetse ndalama zanu.",
+    "language": "ny"
+  },
+  {
+    "question": "Ndingapepese bwanji kuti ndisagwede m'mangawa?",
+    "answer": "Gwiritsani ntchito zomwe mungathe, pepani kukwereta kosafunikira, ndipo malipiritsani bilo ndi kirediti nthawi yake.",
+    "language": "ny"
+  },
+  {
+    "question": "Ndalama zowonjezera (interest) ndi zotani ndipo zimakhudza bwanji mangawa?",
+    "answer": "Ndalama zowonjezera ndi mtengo wokwereta ndalama. Zimawonjezera kuchuluka kwa ndalama zomwe mubwezera pa mangawa.",
+    "language": "ny"
+  },
+  {
+    "question": "Zabwino zogwiritsa ntchito banki ya m'manja ndi zotani?",
+    "answer": "Banki ya m'manja imakupangirani kutumiza ndi kugamula ndalama, kulipira mabilo, kugula ma airtime, ndi kuona zomwe zili muakaunti yanu nthawi iliyonse komanso kulikonse.",
+    "language": "ny"
+  },
+  {
+    "question": "Ma treasury bills ndi otani?",
+    "answer": "Ma treasury bills ndi zibwezi za boma za nthawi yochepa zomwe mungagulire kuti mupeze ndalama zowonjezera mukatha miyezi ingapo.",
+    "language": "ny"
+  },
+  {
+    "question": "Ndingatsegule bwanji akaunti yabanki ku Malawi?",
+    "answer": "Pitani kubanki yomwe mukufuna ndi chizindikiritso chovomerezeka, umboni wokhala, ndi ndalama zoyambira kuti mutsegule akaunti.",
+    "language": "ny"
+  },
+  {
+    "question": "Zabwino zosungira ndalama ndi zotani?",
+    "answer": "Kusunga ndalama kumakuthandizani kukonza mavuto amphamvu, kufika pazolinga za zachuma, ndi kuchepetsa mavuto a zachuma.",
+    "language": "ny"
+  },
+  {
+    "question": "Ndingaganizire zotani asanatero mangawa?",
+    "answer": "Yesani gawo la ndalama zowonjezera, nthawi yobwezera, ndikuwonetsetsa kuti mungathe kulipira malipiro pamwezi.",
+    "language": "ny"
+  },
+  {
+    "question": "Konzekeretsa zachuma ndi chiyani?",
+    "answer": "Konzekeretsa zachuma kumaphatikizapo kukhazikitsa zolinga, kupanga mabajeti, kuyendetsa mangawa, ndi kugulitsa kuti mupeze chitetezo cha zachuma.",
+    "language": "ny"
+  },
+  {
+    "question": "Ndingateteze bwanji ndalama zanga ku kukwera kwa mtengo?",
+    "answer": "Gulitsani m'katundu monga mabondi a boma, masheya, kapena nyumba zomwe zimakula mtengo mwachangu kuposa kukwera kwa mitengo.",
+    "language": "ny"
+  },
+  {
+    "question": "Mabondi a boma ndi otani?",
+    "answer": "Mabondi a boma ndi magulitsa a nthawi yayitali pomwe mumakweretsera boma ndalama ndipo mumalandira ndalama zowonjezera mpaka pobwezeredwa.",
+    "language": "ny"
+  },
+  {
+    "question": "Ndingagulire bwanji masheya ku Malawi?",
+    "answer": "Mungagulire masheya kudzera kwa ogulitsa a malekeziro a Malawi Stock Exchange monga Old Mutual kapena Alliance Capital.",
+    "language": "ny"
+  },
+  {
+    "question": "Kusiyana pakati posunga ndi kugulitsa ndi kotani?",
+    "answer": "Kusunga kumasunga ndalama motetezeka ndi kubwezera kochepa, pomwe kugulitsa kumayembekeza kubwezera kwambiri koma kumaphatikizapo njala.",
+    "language": "ny"
+  },
+  {
+    "question": "Unit trust ndi chiyani?",
+    "answer": "Unit trust ndi gulu lomwe limasonkhanitsa ndalama kuchokera kwa ogulitsa ambiri kugulitsa m'masheya, mabondi, kapena katundu wina wogulitsidwa.",
+    "language": "ny"
+  },
+  {
+    "question": "Kugulitsa kwa anthu ambiri (microfinance) ndi chiyani?",
+    "answer": "Kugulitsa kwa anthu ambiri kumapatsa mangawa ang'onoang'ono ndi ntchito za zachuma kwa anthu kapena mabizinesi ang'onoang'ono omwe alibe mwayi wopeza mabanki.",
+    "language": "ny"
+  },
+  {
+    "question": "Nchifukwa chiyani ndikofunika kukhala ndi inishuarensi?",
+    "answer": "Inishuarensi imatetezani pa zachuma pokana zochitika zosayembekezereka monga matenda, ngozi, kapena katundu wotayika.",
+    "language": "ny"
+  },
+  {
+    "question": "Zolemba zotani zomwe ndimafunira kugwiritsa ntchito inishuarensi?",
+    "answer": "Muyenera kukhala ndi chizindikiritso chovomerezeka, umboni wa mapeto, ndi zambiri za zomwe mukufuna kuteteza.",
+    "language": "ny"
+  },
+  {
+    "question": "Kukwera kwa mitengo (inflation) ndi chiyani?",
+    "answer": "Kukwera kwa mitengo ndi kukwera kwambiri kwa mitengo ya katundu ndi ntchito, kochepetsa mphamvu ya ndalama.",
+    "language": "ny"
+  },
+  {
+    "question": "Ndingayang'anire bwanji malipiro anga?",
+    "answer": "Mungayang'anire malipiro anga pogwiritsa ntchito buku, pulogalamu ya bajeti, kapena tebulo lolembetsera zonse zomwe malipiridwa ndi zomwe zalowetsedwa.",
+    "language": "ny"
+  },
+  {
+    "question": "Ndalama zowonjezera zokulira (compound interest) ndi zotani?",
+    "answer": "Ndalama zowonjezera zokulira ndi ndalama zowonjezera zopezedwa pazokwanira zoyambirira ndi ndalama zowonjezera zasonkhanitsidwa panthawi.",
+    "language": "ny"
+  },
+  {
+    "question": "Mkhalidwe wokweretsa (credit score) ndi chiyani?",
+    "answer": "Mkhalidwe wokweretsa ndi nambala yomwe imaonetsa kuti mungabwezere bwanji ndalama zomwe mwakwerera kutengera mbiri yanu yokweretsa.",
+    "language": "ny"
+  },
+  {
+    "question": "Zabwino zolipirira m'manja ndi zotani?",
+    "answer": "Kulipira m'manja ndi kwachangu, kotetezeka, kochepetsa funso la ndalama, ndi kopanga kuti zilembedwe zachuma.",
+    "language": "ny"
+  },
+  {
+    "question": "Ndingachite chiyani ngati ndataya khadi yanga ya ATM?",
+    "answer": "Lemberani kubanki mwamsanga kuti itseke khadilo ndi kufunsa kachiwiri.",
+    "language": "ny"
+  },
+  {
+    "question": "Bajeti ndi chiyani?",
+    "answer": "Bajeti ndi ndondomeko yomwe imakuthandizani kupanga mapeto anu ndi malipiro anu kuti mufikire zolinga zanu za zachuma.",
+    "language": "ny"
+  },
+  {
+    "question": "Ndingawonjezere bwanji kusunga kwanga?",
+    "answer": "Khazikitsani zolinga zosunga, chepetsani malipiro osafunikira, ndi kusunga gawo lokhazikika la mapeto anu pamwezi uliwonse.",
+    "language": "ny"
+  },
+  {
+    "question": "Zabwino zokhala ndi pensi ndi zotani?",
+    "answer": "Pensi imapatsa mapeto akasiya ntchito, imachepetsa mavuto a zachuma, ndi kuwonetsetsa chitetezo cha nthawi yayitali.",
+    "language": "ny"
+  },
+  {
+    "question": "Ndingalembere bwanji foni yatayika kapena yaba yomwe imagwiritsidwa ntchito pa ndalama zam'manja?",
+    "answer": "Itanani kwa kasitomala wa netiweki yanu mwamsanga kapena pitani kusitolo yapafupi kuti mutseke akaunti yanu.",
+    "language": "ny"
+  },
+  {
+    "question": "Akaunti yosungira ndi yotani?",
+    "answer": "Akaunti yosungira ndi akaunti yabanki yomwe mungasungiremo ndalama, mupeze ndalama zowonjezera, ndi kutulutsa mukafuna.",
+    "language": "ny"
+  },
+  {
+    "question": "Akaunti yamakono (current account) ndi yotani?",
+    "answer": "Akaunti yamakono imagwiritsidwa ntchito makamaka pa malipiro a tsiku ndi tsiku, monga kulandira malipiro ndi kulipira.",
+    "language": "ny"
+  },
+  {
+    "question": "Zofunika zotsegula akaunti yabanki ku Malawi ndi zotani?",
+    "answer": "Mufuna chizindikiritso chovomerezeka, chithunzi cha pasipoti, umboni wokhala, ndi ndalama zoyambira kuti mutsegule akaunti.",
+    "language": "ny"
+  },
+  {
+    "question": "Ndingafunsire bwanji mangawa ku Malawi?",
+    "answer": "Pitani kubanki yanu kapena bungwe la microfinance ndi umboni wa mapeto, chizindikiritso, ndi ndondomeko yobwezera.",
+    "language": "ny"
+  },
+  {
+    "question": "Ndalama zokweretsa (credit facility) ndi zotani?",
+    "answer": "Ndalama zokweretsa ndi malumikizidwe ndi banki omwe amakupangirani kukwereta ndalama mpaka pamlingo wokhazikika mukafuna.",
+    "language": "ny"
+  },
+  {
+    "question": "Malawi Stock Exchange ndi chiyani?",
+    "answer": "Malawi Stock Exchange (MSE) ndi malo omwe makampani amagulitsira ogulitsa masheya kuti asonkhanitsire ndalama.",
+    "language": "ny"
+  },
+  {
+    "question": "Zogawana (dividends) ndi zotani?",
+    "answer": "Zogawana ndi mapeto omwe agawana ndi makampani ndi ogula masheya awo, omwe amalipiridwa m'ndalama kapena masheya onjezeratu.",
+    "language": "ny"
+  },
+  {
+    "question": "Njala zogulitsa pa msika wa masheya ndi zotani?",
+    "answer": "Zogulitsa pa msika wa masheya zingataya mtengo chifukwa chasinthano zachuma, kugwira ntchito kwa kampani, kapena kusintha kwa msika.",
+    "language": "ny"
+  },
+  {
+    "question": "Ndingateteze bwanji kusunga kwanga?",
+    "answer": "Sungani ndalama m'mabanki otetezedwa, pepani chinyengo, gwiritsani ntchito mawu achinsinsi amphamvu, ndi kusiyanitsa zogulitsa zanu.",
+    "language": "ny"
+  },
+  {
+    "question": "Ndalama zamavuto (emergency fund) ndi zotani?",
+    "answer": "Ndalama zamavuto ndi ndalama zosungidwa pazovuta zosayembekezereka monga bilo la mankhwala kapena kufalitsidwa ntchito.",
+    "language": "ny"
+  },
+  {
+    "question": "Ndingasunge bwanji mu ndalama zanga zamavuto?",
+    "answer": "Mwinamwake, sungani zokwanira kukwanitsa malipiro a miyezi itatu mpaka isanu ndi umodzi.",
+    "language": "ny"
+  },
+  {
+    "question": "Kudzipereka pa zachuma (financial discipline) ndi chiyani?",
+    "answer": "Kudzipereka pa zachuma kumatanthauza kuyendetsa malipiro anu, kusunga mpira, ndi kutsata ndondomeko yanu ya zachuma.",
+    "language": "ny"
+  },
+  {
+    "question": "Nchifukwa chiyani ndiyenera kuyamba kugulitsa mwachangu?",
+    "answer": "Kuyamba kugulitsa mwachangu kumapatsa ndalama zanu nthawi yambiri kukula kudzera mundalama zowonjezera zokulira ndi kubwezera kwanthawi yayitali.",
+    "language": "ny"
+  },
+  {
+    "question": "Kusiyana pakati pa khadi ya debit ndi khadi ya kirediti ndi kotani?",
+    "answer": "Khadi ya debit imagwiritsa ntchito ndalama zomwe zili muakaunti yanu yabanki, pomwe khadi ya kirediti imakupangirani kukwereta ndikubweza pambuyo pake.",
+    "language": "ny"
+  },
+  {
+    "question": "Ndingayesere bwanji kusala ndalama zam'manja?",
+    "answer": "Lembani nambala ya USSD ya netiweki yanu (monga *211# ya Airtel Money kapena *444# ya TNM Mpamba) kuti muwone kusala kwanu.",
+    "language": "ny"
+  },
+  {
+    "question": "Zingachitike bwanji ngati silinalipire mangawa anu nthawi yake?",
+    "answer": "Mungakumane ndi zolanga, ndalama zowonjezera zambiri, kapena kutayika kwa chowonjezera, ndipo mbiri yanu yokweretsa ingakhudzidwe.",
+    "language": "ny"
+  },
+  {
+    "question": "Ndingawonjezere bwanji mayeso anga a zachuma?",
+    "answer": "Khazikitsani zolinga zowoneka, yang'anani malipiro anu, pepani kugula mwadzidzidzi, ndi kuyang'ananso zachuma zanu nthawi zonse.",
+    "language": "ny"
+  },
+  {
+    "question": "Njala (risk) mu kugulitsa ndi chiyani?",
+    "answer": "Njala ndi mwayi wakuti gulio lanu litaya mtengo kapena kusabweza zomwe mwayembekezera.",
+    "language": "ny"
+  },
+  {
+    "question": "Zosungira zokhazikika (fixed deposits) ndi zotani?",
+    "answer": "Zosungira zokhazikika ndi akaunti yosungira yomwe ndalama zake zimalowedwa kwa nthawi yokhazikika ndi kubwezera ndalama zowonjezera zambiri.",
+    "language": "ny"
+  },
+  {
+    "question": "Kusuntha kwa ndalama (liquidity) ndi chiyani?",
+    "answer": "Kusuntha kwa ndalama kumatanthauza kuti ndalama zingasinthidwe bwanji ndi mwachangu kukhala ndalama zovuta osataya mtengo.",
+    "language": "ny"
+  },
+  {
+    "question": "Nchifukwa chiyani ndiyenera kulipira misonkho?",
+    "answer": "Kulipira misonkho kumathandizira ntchito za umoyo monga thanzi, maphunziro, ndi kupanga zida.",
+    "language": "ny"
+  },
+  {
+    "question": "Ndingachepetsere bwanji malipiro anga?",
+    "answer": "Pepani kugula kosafunikira, yesanitsani mitengo, konzani kugula, ndi kulemba malipiro onse.",
+    "language": "ny"
+  },
+  {
+    "question": "Ntchito ya makampani a inishuarensi ku Malawi ndi yanji?",
+    "answer": "Makampani a inishuarensi amathandiza anthu ndi mabizinesi kubwezeretsa kuchokera pakutayika kwa zachuma chifukwa cha ngozi kapena mavuto.",
+    "language": "ny"
+  },
+  {
+    "question": "Inishuarensi ya thanzi ndi yotani?",
+    "answer": "Inishuarensi ya thanzi imalipira zokwana za mankhwala za matenda kapena ngozi, kuchepetsa mkatizo wa zokwana za thanzi.",
+    "language": "ny"
+  },
+  {
+    "question": "Inishuarensi ya umoyo ndi yotani?",
+    "answer": "Inishuarensi ya umoyo imapatsa thandizo la zachuma kwa banja lanu pambuyo pa imfa yanu kapena panthawi yokwanira ya ndondomeko.",
+    "language": "ny"
+  },
+  {
+    "question": "Inishuarensi ya zachilimo ndi yotani?",
+    "answer": "Inishuarensi ya zachilimo imateteza alimi pokana kutayika chifukwa cha njala, madzi, kapena tizilombo.",
+    "language": "ny"
+  },
+  {
+    "question": "Zabwino zogwiritsa ntchito ndalama zam'manja ndi zotani?",
+    "answer": "Ndalama zam'manja zimapanga kuti zikhale zosavuta kutuma ndi kulandira ndalama, kulipira mabilo, ndi kugula ma airtime osapita kubanki.",
+    "language": "ny"
+  },
+  {
+    "question": "Ndingachite chiyani ngati ndingaganize kuti ndili ndi chinyengo cha zachuma?",
+    "answer": "Lemberani mwamsanga kubanki yanu, wopatsa ndalama zam'manja, kapena kwa apolisi kuti mupewe kutayika kwambiri.",
+    "language": "ny"
+  },
+  {
+    "question": "Ndingapepese bwanji chinyengo pa intaneti?",
+    "answer": "Musagawane zambiri za inu kapena mawu achinsinsi, yesetsani kuchokera kwa omaliza asanagwiritse ntchito, ndi gwiritsani ntchito mawebusayiti okhulupirika.",
+    "language": "ny"
+  },
+  {
+    "question": "Kufunika kwa kusunga zolemba mu zachuma ndi kotani?",
+    "answer": "Kusunga zolemba kumathandiza kuyang'anira malipiro, kuyang'anira kusunga, ndi kukonzekera kuyesedwa kapena kulembera misonkho.",
+    "language": "ny"
+  },
+  {
+    "question": "Cholinga cha zachuma ndi chiyani?",
+    "answer": "Cholinga cha zachuma ndi cholinga chokhazikika chomwe mukupanga kufika, monga kugula nyumba, kusunga za sukulu, kapena kusiya ntchito.",
+    "language": "ny"
+  },
+  {
+    "question": "Ndingawerengere bwanji ndalama zowonjezera pa zosungira?",
+    "answer": "Chulukitsani ndalama zanu zoyambirira ndi gawo la ndalama zowonjezera ndi nthawi yake, kenako gawani pa 100 kuti mupeze ndalama zowonjezera zomwe zapezedwa.",
+    "language": "ny"
+  },
+  {
+    "question": "Zabwino za kupanga bajeti ndi zotani?",
+    "answer": "Kupanga bajeti kumathandiza kuyendetsa malipiro, kuyendetsa mangawa, ndikuwonetsetsa kuti mumasula ndi kugulitsa mpira.",
+    "language": "ny"
+  },
+  {
+    "question": "Banki yam'manja (digital banking) ndi yotani?",
+    "answer": "Banki yam'manja imakupangirani kuti mupeze ntchito zabanki pa intaneti kapena kudzera mapulogalamu a m'manja nthawi iliyonse.",
+    "language": "ny"
+  },
+  {
+    "question": "Kugula kupitirira (overdraft) ndi chiyani?",
+    "answer": "Kugula kupitirira kumakupangirani kutulutsa ndalama zambiri kuposa zomwe zili muakaunti yanu, mpaka pamlingo wokhazikika.",
+    "language": "ny"
+  },
+  {
+    "question": "Zotumizira (remittances) ndi zotani?",
+    "answer": "Zotumizira ndi ndalama zomwe zimatumizidwa ndi anthu ogwira ntchito akunja kuthandizira mabanja awo kapena kugulitsa kunyumba.",
+    "language": "ny"
+  },
+  {
+    "question": "Kukwera kwa mitengo kumakhudza bwanji kusunga?",
+    "answer": "Kukwera kwa mitengo kumachepetsa mphamvu ya ndalama zanu, zomwe zimapanga kuti zikhale zofunika kugulitsa pomwe kubwezera kumapambana kukwera kwa mitengo.",
+    "language": "ny"
+  },
+  {
+    "question": "Zabwino zogulitsa mabondi a boma ndi zotani?",
+    "answer": "Mabondi a boma ndi ogulitsa otetezeka omwe amapatsa mapeto okhazikika ndi kusunga ndalama zoyambirira.",
+    "language": "ny"
+  },
+  {
+    "question": "Ndingayambire bwanji kusunga ndalama?",
+    "answer": "Yambani mwakhazikitsa cholinga chosunga, kutsegula akaunti yosungira, ndi kusunga gawo la mapeto anu pamwezi uliwonse.",
+    "language": "ny"
+  },
+  {
+    "question": "Ndondomeko yobwezera mangawa ndi yotani?",
+    "answer": "Ndondomeko yobwezera imaonetsa kuti ndalama zingati zomwe mukuyenera kulipira ndi nthawi yake, zomwe zikuthandizani kuyendetsa mangawa mwa udindo.",
+    "language": "ny"
+  },
+  {
+    "question": "Kudzidalira pa zachuma (financial independence) ndi chiyani?",
+    "answer": "Kudzidalira pa zachuma kumatanthauza kukhala ndi mapeto okwanira kapena kusunga kukwanitsa malipiro anu osadalira ena.",
+    "language": "ny"
+  },
+  {
+    "question": "Nchifukwa chiyani ndikofunika kusiyanitsa zogulitsa?",
+    "answer": "Kusiyanitsa zogulitsa kumachepetsa njala posiyanitsa ndalama m'mitundu yosiyanasiyana ya katundu.",
+    "language": "ny"
+  },
+  {
+    "question": "Ndingalembetsere bwanji ndalama zam'manja ku Malawi?",
+    "answer": "Kuti mulembetse Airtel Money kapena TNM Mpamba, pitani kwa ogulitsa ovomerezeka ndi chizindikiritso chanu ndi khadı ya SIM kuti mumalize njira yolembetsera.",
+    "language": "ny"
+  },
+  {
+    "question": "Ndingasunge bwanji ndalama mu akaunti yanga ya ndalama zam'manja?",
+    "answer": "Pitani kwa ogulitsa ovomerezeka a Airtel Money kapena TNM Mpamba, apatseni ndalama zovuta, ndi nambala yanu yam'manja. Wogulitsa adzasunga ndalama mu akaunti yanu.",
+    "language": "ny"
+  },
+  {
+    "question": "Ndingatulutse bwanji ndalama zovuta kuchokera ku akaunti yanga ya ndalama zam'manja?",
+    "answer": "Pitani kwa wogulitsa ovomerezeka, onetsani chizindikiritso chanu, patsani nambala yanu yam'manja, ndi kutsimikizira malumikizidwe pafoni yanu kuti mulandire ndalama zanu.",
+    "language": "ny"
+  },
+  {
+    "question": "Ndingayesere bwanji kusala ndalama zam'manja?",
+    "answer": "Lembani *211# ya Airtel Money kapena *444# ya TNM Mpamba, kenako sankhani njira yosalira kuti muwone kusala kwa akaunti yanu.",
+    "language": "ny"
+  },
+  {
+    "question": "Ndingatumize bwanji ndalama pogwiritsa ntchito ndalama zam'manja?",
+    "answer": "Lembani nambala ya USSD ya wopatsa wanu (*211# ya Airtel, *444# ya TNM), sankhani 'Tumiza Ndalama,' lowetsani nambala yomwe mugamulira, ndalama, ndi kutsimikizira ndi PIN yanu.",
+    "language": "ny"
+  },
+  {
+    "question": "Kodi ndingatumize ndalama zam'manja ku netiweki ina ku Malawi?",
+    "answer": "Inde. Airtel Money ndi TNM Mpamba zonse zimathandizira kusunthira kuyimba netiweki mkati mwa Malawi.",
+    "language": "ny"
+  },
+  {
+    "question": "Ndingagulire bwanji ma airtime pogwiritsa ntchito ndalama zam'manja?",
+    "answer": "Lembani nambala ya USSD ya wopatsa wanu ndikusankha 'Gula Airtime,' lowetsani ndalama ndikutsimikizira. Mungagulire nokha kapena nambala ina.",
+    "language": "ny"
+  },
+  {
+    "question": "Ndingalipire bwanji mabilo pogwiritsa ntchito ndalama zam'manja?",
+    "answer": "Sankhani njira ya 'Lipira Mabilo' m'menyu yanu ya ndalama zam'manja, sankhani ntchito (monga ESCOM kapena Water Board), ndi kulowetsa zambiri za akaunti yanu ndi ndalama.",
+    "language": "ny"
+  },
+  {
+    "question": "Ndingachite chiyani ngati malumikizidwe a ndalama zam'manja atayika?",
+    "answer": "Sungani ID ya malumikizidwe ndikumalumikizana ndi kasitomala wa wopatsa wanu wa m'manja kuthandizidwa kapena pitani kwa wogulitsa wapafupi.",
+    "language": "ny"
+  },
+  {
+    "question": "Ndingsinthe bwanji PIN yanga ya ndalama zam'manja?",
+    "answer": "Lembani nambala ya USSD ya ndalama zam'manja, pitani ku 'Akaunti Yanga' kapena 'Zokonzekera,' ndikusankha 'Sinthani PIN.' Tsatirani zomwe zikuwonetsedwa kukhazikitsa PIN yatsopano.",
+    "language": "ny"
+  },
+  {
+    "question": "Ndingachite chiyani ngati ndinayiwala PIN yanga ya ndalama zam'manja?",
+    "answer": "Pitani kukamba la kasitomala la wopatsa wanu ndi chizindikiritso chanu kuti m'bwezeretsenso PIN yanu motetezeka.",
+    "language": "ny"
+  },
+  {
+    "question": "Ndingabwezereze bwanji malumikizidwe a ndalama zam'manja olakwika?",
+    "answer": "Lumikizanani ndi kasitomala mwamsanga ndi ID ya malumikizidwe ndi zambiri. Ngati ndalama sizinatulutse, zingabwezeredwe.",
+    "language": "ny"
+  },
+  {
+    "question": "Ndingalumikize bwanji akaunti yanga yabanki ku ndalama zam'manja?",
+    "answer": "Gwiritsani ntchito pulogalamu ya m'manja ya banki yanu kapena USSD kulumikiza akaunti yabanki yanu ndi Airtel Money kapena TNM Mpamba pa kusunthira pakati pa maakaunti.",
+    "language": "ny"
+  },
+  {
+    "question": "Kodi ndingagwiritse ntchito ndalama zam'manja popanda intaneti?",
+    "answer": "Inde. Mungapeze ntchito zonse pogwiritsa ntchito manambala a USSD osafunikira kulumikizidwa kwa intaneti.",
+    "language": "ny"
+  },
+  {
+    "question": "Kodi ndalama zam'manja ndi zotetezeka kugwiritsa ntchito?",
+    "answer": "Inde, ndalama zam'manja ndi zotetezeka ngati mumasunga PIN yanu m'chinsinsi, mugwiritsa ntchito ogulitsa okhulupirika, ndi kutsimikizira malumikizidwe onse mwachidwi.",
+    "language": "ny"
+  },
+  {
+    "question": "Kodi ndingatulutse ndalama zam'manja kuchokera ku ATM ku Malawi?",
+    "answer": "Inde. Mabanki ena ndi opatsa amalola kutulutsa kwa ATM pogwiritsa ntchito zosankha za Airtel Money kapena TNM Mpamba pa ATM.",
+    "language": "ny"
+  },
+  {
+    "question": "Ndingayesere bwanji mbiri yanga yamalumikizidwe pa ndalama zam'manja?",
+    "answer": "Pitani kumenyu yanu ya ndalama zam'manja ndikusankha 'Statement Yaching'ono' kapena 'Mbiri Yamalumikizidwe' kuti muwone malumikizidwe aposachedwa.",
+    "language": "ny"
+  },
+  {
+    "question": "Malipiro ogwiritsa ntchito ndalama zam'manja ndi otani?",
+    "answer": "Malipiro amalumikizidwe amadalira wopatsa ntchito ndi mtundu wamalumikizidwe. Mungawone malipiro aposachedwa m'menyu ya ndalama zam'manja.",
+    "language": "ny"
+  },
+  {
+    "question": "Kodi ndingatsegule akaunti ya ndalama zam'manja ya wina?",
+    "answer": "Ayi. Wina aliyense ayenera kulembetsa akaunti yake pogwiritsa ntchito chizindikiritso chake ndi khadı ya SIM.",
+    "language": "ny"
+  },
+  {
+    "question": "Ndingachite chiyani ngati ndataya khadı ya SIM yolumikizidwa ndi akaunti yanga ya ndalama zam'manja?",
+    "answer": "Lemberani mwamsanga kwa wopatsa wanu wa m'manja, tsekani SIM, ndi kufunsa kachiwiri kuti muteteze akaunti yanu.",
+    "language": "ny"
+  },
+  {
+    "question": "Banki yam'manja (mobile banking) ndi yotani?",
+    "answer": "Banki yam'manja imalola makasitomala kuti apeze ntchito zabanki monga kufunsa zosala, kusunthira, ndi kulipira mabilo kudzera mapulogalamu a m'manja kapena manambala a USSD.",
+    "language": "ny"
+  },
+  {
+    "question": "Ndingalembetsere bwanji banki yam'manja ku Malawi?",
+    "answer": "Pitani kubanki yanu ndi kulemba fomu yolembetsera banki yam'manja kapena kulembetsa pogwiritsa ntchito USSD ya banki yanu kapena pulogalamu ya m'manja.",
+    "language": "ny"
+  },
+  {
+    "question": "Ndingalumikize bwanji akaunti yanga yabanki ku banki yam'manja?",
+    "answer": "Mungalumikize akaunti yanu polembetsa nambala yanu yam'manja kubanki yanu kapena kudzera pulogalamu ya banki yanu kuti mulumikize mwamsanga.",
+    "language": "ny"
+  },
+  {
+    "question": "Kodi ndingasunthire ndalama kuchokera ku akaunti yanga yabanki kupita ku ndalama zam'manja?",
+    "answer": "Inde. Mabanki ambiri ku Malawi amakulolani kusunthira ndalama pakati pa akaunti yabanki yanu ndi Airtel Money kapena TNM Mpamba pogwiritsa ntchito pulogalamu yawo ya m'manja kapena USSD.",
+    "language": "ny"
+  },
+  {
+    "question": "Kodi ndingalandidwe ndalama kuchokera ku akaunti yanga ya ndalama zam'manja kupita ku akaunti yanga yabanki?",
+    "answer": "Inde. Mungatulutse ndalama kuchokera ku waleti yanu ya ndalama zam'manja kupita ku akaunti yabanki yolumikizidwa mwamsanga.",
+    "language": "ny"
+  },
+  {
+    "question": "Ndingayesere bwanji kusala kwa akaunti yabanki yanga pogwiritsa ntchito banki yam'manja?",
+    "answer": "Lembani nambala ya USSD ya banki yanu kapena lowani mu pulogalamu ya m'manja ya banki kuti muwone kusala kwanu mwamsanga.",
+    "language": "ny"
+  },
+  {
+    "question": "Manambala a USSD amalembedwa a banki yam'manja ku Malawi ndi ati?",
+    "answer": "Zitsanzo zili ndi *626# ya National Bank of Malawi, *525# ya FDH Bank, ndi *447# ya Standard Bank Malawi.",
+    "language": "ny"
+  },
+  {
+    "question": "Ndingasunthire bwanji ndalama pogwiritsa ntchito banki yam'manja?",
+    "answer": "Lowani mu pulogalamu ya m'manja ya banki yanu kapena lembani nambala yake ya USSD, sankhani 'Sunthira Ndalama,' lowetsani zambiri zomwe zigamulidwa, ndi kutsimikizira ndi PIN yanu.",
+    "language": "ny"
+  },
+  {
+    "question": "Ndingalipire bwanji mabilo pogwiritsa ntchito banki yam'manja?",
+    "answer": "Sankhani njira ya 'Lipira Mabilo' mu pulogalamu ya banki yanu kapena menyu ya USSD ndikusankha wopatsa ntchito, monga ESCOM kapena Water Board.",
+    "language": "ny"
+  },
+  {
+    "question": "Kodi banki yam'manja ndi yotetezeka?",
+    "answer": "Banki yam'manja ndi yotetezeka ngati mugwiritsa ntchito mawu achinsinsi amphamvu, mulepherese kugawana PIN yanu, ndi kugwiritsa ntchito ma netiweki okhulupirika ndi zida.",
+    "language": "ny"
+  },
+  {
+    "question": "Ndingachite chiyani ngati foni yanga ya banki yam'manja yaba?",
+    "answer": "Lumikizanani ndi banki yanu mwamsanga kuti itsekere kupeza banki yam'manja ndi kusintha mawu anu achinsinsi kapena zizindikiritso za PIN.",
+    "language": "ny"
+  },
+  {
+    "question": "Kodi ndingagwiritse ntchito banki yam'manja popanda intaneti?",
+    "answer": "Inde, mungagwiritse ntchito banki yam'manja kudzera manambala a USSD ngakhale popanda kulumikizidwa kwa intaneti.",
+    "language": "ny"
+  },
+  {
+    "question": "Malire amalumikizidwe a tsiku lili lonse a banki yam'manja ndi otani?",
+    "answer": "Malire amalumikizidwe amasiyana kudzera banki koma amakhala pakati pa MK 100,000 ndi MK 1,000,000 patsiku lililonse kutengera mtundu wa akaunti yanu.",
+    "language": "ny"
+  },
+  {
+    "question": "Kodi ndingatsegule akaunti yabanki pogwiritsa ntchito banki yam'manja?",
+    "answer": "Mabanki ena ku Malawi amalola kutsegula akaunti yadijitale kudzera mapulogalamu awo kapena pokwera webusayiti yao ndi chizindikiritso chanu ndi chithunzi.",
+    "language": "ny"
+  },
+  {
+    "question": "Kodi ndingatseke khadi yanga ya ATM pogwiritsa ntchito banki yam'manja?",
+    "answer": "Inde. Mabanki ambiri amapatsa zosankha mu pulogalamu yawo kapena menyu ya USSD kuti mutseke khadi yatayika kapena yaba mwamsanga.",
+    "language": "ny"
+  },
+  {
+    "question": "Kodi ndingaone mbiri yanga yabanki pogwiritsa ntchito banki yam'manja?",
+    "answer": "Inde. Mungaone malumikizidwe aposachedwa kapena kufunsa statement yaching'ono pogwiritsa ntchito pulogalamu ya m'manja ya banki yanu kapena ntchito ya USSD.",
+    "language": "ny"
+  },
+  {
+    "question": "Kodi ndingagulire ma airtime pogwiritsa ntchito banki yam'manja?",
+    "answer": "Inde. Mungagulire ma airtime nokha kapena ena pogwiritsa ntchito pulogalamu ya m'manja ya banki yanu kapena nambala ya USSD.",
+    "language": "ny"
+  },
+  {
+    "question": "Ndingsinthe bwanji PIN yanga ya banki yam'manja?",
+    "answer": "Gwiritsani ntchito pulogalamu ya m'manja ya banki yanu kapena pitani kwa bungwe lapafupi kuti m'bwezeretsenso PIN yanu motetezeka.",
+    "language": "ny"
+  },
+  {
+    "question": "Malipiro ogwiritsa ntchito banki yam'manja ndi otani?",
+    "answer": "Malipiro amadalira banki yanu ndi mtundu wamalumikizidwe. Mungawone malipiro mu pulogalamu ya m'manja ya banki kapena webusayiti.",
+    "language": "ny"
+  },
+  {
+    "question": "Nchifukwa chiyani malumikizidwe anga a banki yam'manja akutaya?",
+    "answer": "Zingatayike chifukwa cha netiweki yopanda kanthu, ndalama zosakwanira, zambiri zolakwika, kapena kukonza dongosolo. Yesaninso pambuyo pake kapena lumikizanani ndi banki yanu.",
+    "language": "ny"
+  },
+  {
+    "question": "Ndingsindikizire bwanji zambiri zanga zolumikizana za banki yam'manja?",
+    "answer": "Pitani kwa bungwe la banki yanu kapena sindikizani zambiri zanu mu pulogalamu ya m'manja pansi pa zokonzekera za akaunti.",
+    "language": "ny"
+  },
+  {
+    "question": "Kodi ndingatumize ndalama m'mayiko ena kudzera banki yam'manja ku Malawi?",
+    "answer": "Mabanki ena amathandizira kusunthira kumayiko ena kudzera banki yam'manja, makamaka kwa maakaunti olumikizidwa ndi Visa kapena Mastercard.",
+    "language": "ny"
+  },
+  {
+    "question": "Ndingachite chiyani ngati ndingaganize chinyengo pa akaunti yanga ya banki yam'manja?",
+    "answer": "Lumikizanani ndi banki yanu mwamsanga, tsekani akaunti yanu ngati zingatheke, ndi kusintha mawu anu olowera ndi zizindikiritso za PIN.",
+    "language": "ny"
+  },
+  {
+    "question": "Ndingatulutse bwanji ndalama pogwiritsa ntchito ATM ku Malawi?",
+    "answer": "Lowetsani khadi yanu mu ATM, lowetsani PIN yanu, sankhani 'Tulutsa Ndalama Zovuta,' sankhani mtundu wa akaunti yanu, lowetsani ndalama, ndi kusonkhanitsa ndalama zovuta.",
+    "language": "ny"
+  },
+  {
+    "question": "Kodi ndingatulutse ndalama popanda khadi ya ATM?",
+    "answer": "Inde. Mabanki ena amalola kutulutsa zopanda khadi pogwiritsa ntchito mapulogalamu a banki yam'manja kapena manambala a USSD pogwira nambala yotulutsa.",
+    "language": "ny"
+  },
+  {
+    "question": "Ndingayesere bwanji kusala kwa akaunti yanga pa ATM?",
+    "answer": "Lowetsani khadi yanu, lowetsani PIN yanu, ndikusankha 'Kufunsa Kusala' kuti muwone kusala kopatsidwa pachiwonetsero kapena lisiti yosindikizidwa.",
+    "language": "ny"
+  },
+  {
+    "question": "Ndingachite chiyani ngati khadi yanga ya ATM yatayika kapena yaba?",
+    "answer": "Lumikizanani ndi banki yanu mwamsanga kuti itseke khadilo, kenako pitani kwa bungwe lanu kuti mufunse khadilo kachiwiri.",
+    "language": "ny"
+  },
+  {
+    "question": "Kodi ndingasinthe PIN yanga ya khadi ya ATM?",
+    "answer": "Inde. Mungasinthe PIN yanu pa ATM iliyonse posankha njira ya 'Sinthani PIN' ndikutsatira malangizo.",
+    "language": "ny"
+  },
+  {
+    "question": "Ndingachite chiyani ngati ATM sinatulutse ndalama koma inachotsa ndalama?",
+    "answer": "Sungani zambiri zamalumikizidwe ndikumalumikizana ndi kasitomala wa banki yanu kapena pitani kwa bungwe kuti mulengeze vutoli.",
+    "language": "ny"
+  },
+  {
+    "question": "Kodi pali malipiro ogwiritsa ntchito ATM kuchokera kumabanki ena?",
+    "answer": "Inde. Kugwiritsa ntchito ATM ya banki ina kumaphatikizapo malipiro ang'onoang'ono, omwe amasiyana kutengera banki.",
+    "language": "ny"
+  },
+  {
+    "question": "Ndingagwiritse ntchito bwanji khadi yanga ya ATM pa kugula pa intaneti?",
+    "answer": "Onetsetsani kuti khadi yanu yakhazikitsidwa pa malumikizidwe a intaneti, kenako lowetsani nambala yakhadi yanu, tsiku lotha, ndi CVV mukamagula pa intaneti.",
+    "language": "ny"
+  },
+  {
+    "question": "Kodi ndingagwiritse ntchito khadi yanga ya ATM ya Malawi kunja?",
+    "answer": "Inde. Ngati ndi Visa kapena Mastercard, mungagwiritse ntchito kunja kumene makadi amenewa amaloledwa.",
+    "language": "ny"
+  },
+  {
+    "question": "Ndingatumize bwanji ndalama kwa banja kumudzi?",
+    "answer": "Gwiritsani ntchito ntchito za ndalama zam'manja monga Airtel Money kapena TNM Mpamba kuti mutumize ndalama mwachindunji kufoni ya banja lanu, ngakhale m'midzi.",
+    "language": "ny"
+  },
+  {
+    "question": "Kodi ndingatumize ndalama kwa wina aliyense popanda foni kumudzi?",
+    "answer": "Inde. Mungatumize kwa wogulitsa okhulupirika pafupi nawo, ndi wogamulira angasonkhanitse ndalama ndi chizindikiritso.",
+    "language": "ny"
+  },
+  {
+    "question": "Njira yabwino yothandizira banja langa kumudzi pa zachuma ndi yanji?",
+    "answer": "Mungatumize ndalama zam'manja mpira, thandizani pazakudya, kapena gulitsani mazana opezera mapeto kwa iwo.",
+    "language": "ny"
+  },
+  {
+    "question": "Ndingayambire bwanji bizinesi yaching'ono ku Malawi?",
+    "answer": "Yambani podziwa zofunikira m'mudzi mwanu, konzani bizinesi yanu, sungani kapena pezani ndalama zoyambira, ndi kulembetsa bizinesi yanu mwamalamulo.",
+    "language": "ny"
+  },
+  {
+    "question": "Ziganizo zabwino za bizinesi zaching'ono ku Malawi ndi zotani?",
+    "answer": "Ziganizo zabwino zili ndi masitolo ogulitsira zakudya, ma ofesi a ndalama zam'manja, kukhalitsa nkuku, kukhalitsa, kugulitsa zakudya, ndi ntchito za saluni.",
+    "language": "ny"
+  },
+  {
+    "question": "Ndingapezere bwanji mangawa a bizinesi ku Malawi?",
+    "answer": "Pitani kubanki, bungwe la microfinance, kapena SACCO ndi ndondomeko ya bizinesi, umboni wa mapeto, ndi chowonjezera ngati chofunikira.",
+    "language": "ny"
+  },
+  {
+    "question": "Ndingsunge bwanji ndalama kuti ndiyambe bizinesi?",
+    "answer": "Tsegulani akaunti yosungira, khazikitsani cholinga chosunga pamwezi, ndi kuchepetsa malipiro osafunikira kuti mukonze ndalama zanu zobizinesira.",
+    "language": "ny"
+  },
+  {
+    "question": "Kodi ndingagwiritse ntchito ndalama zam'manja pa bizinesi yanga?",
+    "answer": "Inde. Mungalandidwe malipiro, kulipira ogulitsa, ndi kuyendetsa malumikizidwe a tsiku ndi tsiku pogwiritsa ntchito ma waleti a bizinesi a Airtel Money kapena TNM Mpamba.",
+    "language": "ny"
+  },
+  {
+    "question": "Ndingalengezere bwanji bizinesi yanga yaching'ono ku Malawi?",
+    "answer": "Gwiritsani ntchito zida za ulusi wapadziko lonse, zolemba pa mudzi, mau ochezera, ndi isiyoni yam'mudzi kukweza malonda kapena ntchito zanu.",
+    "language": "ny"
+  },
+  {
+    "question": "Mavuto omwe amakumana nawo mabizinesi ang'onoang'ono ku Malawi ndi otani?",
+    "answer": "Mavuto ali ndi kupeza ndalama zochepa, zida zopanda kanthu, kupeza zambiri zamsika zopanda, ndi magetsi osakhazikika.",
+    "language": "ny"
+  },
+  {
+    "question": "Ndingsunge bwanji zolemba pa bizinesi yanga yaching'ono?",
+    "answer": "Gwiritsani ntchito buku kapena tebulo lolembetsera malonda a tsiku ndi tsiku, malipiro, ndi mapeto. Izizi zithandiza kuyang'anira kugwira ntchito ndi kupanga kukula.",
+    "language": "ny"
+  },
+  {
+    "question": "Ndingalembetsere bwanji bizinesi yanga ku Malawi?",
+    "answer": "Pitani kwa Registrar General kapena gwiritsani ntchito dongosolo la boma la Malawi lolembetsera bizinesi pa intaneti kuti mulembetse bizinesi yanu mwamalamulo.",
+    "language": "ny"
+  },
+  {
+    "question": "Misonkho yotani imene mabizinesi ang'onoang'ono amalipira ku Malawi?",
+    "answer": "Mabizinesi ang'onoang'ono amalipira misonkho ya mapeto, malipiro a laisensi ya bizinesi, ndi nthawi zina VAT ngati alembetsedwa.",
+    "language": "ny"
+  },
+  {
+    "question": "Kodi ndingagwiritse ntchito bizinesi kuchokera kunyumba?",
+    "answer": "Inde. Anthu ambiri amayendetsa mabizinesi akunyumba monga kukhalitsa, kugulitsa zakudya, ndi ntchito zolimbikitsa foni.",
+    "language": "ny"
+  },
+  {
+    "question": "Ndingakulitsire bwanji bizinesi yanga yaching'ono?",
+    "answer": "Bwezeretsaninso mapeto, konzani ntchito ya makasitomala, kwezani bizinesi yanu, ndi kuyendetsa malipiro mwachidwi.",
+    "language": "ny"
+  },
+  {
+    "question": "Kodi ndingapezere bwanji maphunziro a bizinesi ku Malawi?",
+    "answer": "Mabungwe monga SMEDI, TEVETA, ndi ma NGO amapatsa maphunziro a wamalonda ndi kuyendetsa bizinesi.",
+    "language": "ny"
+  },
+  {
+    "question": "Ndingatsegule bwanji bizinesi ya ofesi ya ndalama zam'manja?",
+    "answer": "Lumikizanani ndi Airtel kapena TNM kuti mafunsidwe ngati wogulitsa, kwaniritsani zofunikira zawo, ndi kusunga ndalama zoyambira kuti muthe kuyamba.",
+    "language": "ny"
+  },
+  {
+    "question": "Kodi ndingayendetse masitolo angapo a ndalama zam'manja?",
+    "answer": "Inde. Mukadalitsidwa, mungagwiritse ntchito masitolo angapo monga momwe zilili ngati aliwonse ali ndi zolemba zovomerezeka ndi kusala kwa ndalama.",
+    "language": "ny"
+  },
+  {
+    "question": "Ndingateteze bwanji ndalama zanga zabizinesi?",
+    "answer": "Siyanitsani akaunti za inu ndi za bizinesi, sungani zolemba, sungani mubanki wotetezeka, ndi kupewa kutenga ndalama zambiri zovuta.",
+    "language": "ny"
+  },
+  {
+    "question": "Ndingayambire bwanji kusunga ndalama ku Malawi?",
+    "answer": "Tsegulani akaunti yosungira kubanki kapena bungwe la microfinance, ikani ndalama zokhazikika mpira, ndi kupewa malipiro osafunikira kuti mukulitse kusunga kwanu.",
+    "language": "ny"
+  },
+  {
+    "question": "Zabwino zokhala ndi akaunti yosungira ndi zotani?",
+    "answer": "Maakaunti osungira amathandiza kusunga ndalama motetezeka, kupeza ndalama zowonjezera, kupatsa mwayi wopeza ndalama, ndi kukulitsa mayeso achilengedwe a zachuma.",
+    "language": "ny"
+  },
+  {
+    "question": "Kodi ndingasunge pogwiritsa ntchito ndalama zam'manja?",
+    "answer": "Inde. Airtel Money ndi TNM Mpamba zimapatsa zosankha zosunga momwe mungasungiremo, mutulutse, ndi kupeza ndalama zowonjezera kudzera mawaleti am'manja.",
+    "language": "ny"
+  },
+  {
+    "question": "Zosungira zokhazikika (fixed deposit) ndi zotani ndipo zimagwira ntchito bwanji?",
+    "answer": "Zosungira zokhazikika ndi gulio labanki pomwe mumasunga ndalama kwa nthawi yokhazikika pogwira gawo lokhazikika la ndalama zowonjezera. Simungatulutse asanakwaniritsidwe popanda zolanga.",
+    "language": "ny"
+  },
+  {
+    "question": "Ndingagulitsire bwanji ku Malawi?",
+    "answer": "Mungagulitse m'masheya pa Malawi Stock Exchange, kugula mabondi a boma, kuyamba bizinesi, kapena kugulitsa m'nyumba ndi katundu wina opezera mapeto.",
+    "language": "ny"
+  },
+  {
+    "question": "Malawi Stock Exchange (MSE) ndi chiyani?",
+    "answer": "MSE ndi msika woyendetsedwa umene ogulitsa angagulire ndi kugulitsa masheya a makampani omwe alembedwa ku Malawi.",
+    "language": "ny"
+  },
+  {
+    "question": "Ndingatsegule bwanji akaunti yogulitsira pa MSE?",
+    "answer": "Tsegulani akaunti yogulitsa ndi Central Securities Depository (CSD) ndi wogulitsa wa masheya yemwe waloledwa ku Malawi, ndipo kenako ikani maoda ogula kapena ogulitsa kudzera kwa wogulitsa wanu.",
+    "language": "ny"
+  },
+  {
+    "question": "Kodi mabondi a boma ndi ogulitsa otetezeka?",
+    "answer": "Inde. Mabondi a boma amaganzidwa kuti ndi otetezeka chifukwa amathandizidwa ndi boma, ndipo amapatsa malipiro okhazikika pa nthawi yokhazikika.",
+    "language": "ny"
+  },
+  {
+    "question": "Pensi ndi chiyani?",
+    "answer": "Pensi ndi pulogalamu yomwe mumasulira ndalama panthawi yamagulu kuti mulandire mapeto akasiya ntchito.",
+    "language": "ny"
+  },
+  {
+    "question": "Ndingawonjezere bwanji pensi ku Malawi?",
+    "answer": "Mungawonjezere kudzera mu ndondomeko ya pensi ya wogwira nawo ntchito, ndondomeko za pensi za inu, kapena ndalama zobwezeretsa za boma.",
+    "language": "ny"
+  },
+  {
+    "question": "Ndondomeko ya Pensi ya Dziko la Malawi ndi yotani?",
+    "answer": "Ndindondomeko yoyendetsedwa ndi boma yobwezeretsa pomwe ogwira ntchito ndi ogwira nawo ntchito amawonjezera gawo la malipiro a mwezi kuti awonetsetse mapeto akasiya ntchito.",
+    "language": "ny"
+  },
+  {
+    "question": "Kodi ndingapezere pensi yanga asanasiye ntchito?",
+    "answer": "Mwinamwake ayi. Ndalamazo zimagwiritsidwa ntchito pakusiya ntchito, koma ndondomeko zina zimalola kutulutsa zina m'mikhalidwe ina monga mavuto amphamvu a thanzi.",
+    "language": "ny"
+  },
+  {
+    "question": "Nchifukwa chiyani kugulitsa ndi kofunika?",
+    "answer": "Kugulitsa kumathandiza kuti ndalama zanu zikule mwachangu kuposa kusunga kwambiri, kumateteza pokana kukwera kwa mitengo, ndi kumanga chuma chaanthawi yayitali cha chitetezo.",
+    "language": "ny"
+  },
+  {
+    "question": "Kusiyana pakati posunga ndi kugulitsa ndi kotani?",
+    "answer": "Kusunga ndi kuika ndalama patali motetezeka pazofunika zaanthawi yochepa, momwe mumapezera ndalama zowonjezera zochepa. Kugulitsa ndi kugwiritsa ntchito ndalama kupezera kubwezera kwambiri panthawi yayitali, ndi njala yambiri.",
+    "language": "ny"
+  },
+  {
+    "question": "Ndingsiyanitsire bwanji zogulitsa zanga?",
+    "answer": "Siyanitsani ndalama zanu m'katundu osiyanasiyana monga masheya, mabondi, nyumba, ndi mabizinesi kuti muchepetse njala ndi kubwezera kobwera.",
+    "language": "ny"
+  },
+  {
+    "question": "Njala zomwe zimalembedwa mu kugulitsa ndi zotani?",
+    "answer": "Njala zomalembedwa zili ndi kusintha kwa msika, kukwera kwa mitengo, mavuto osuntha ndalama, kuyendetsa kolakwika kwa bizinesi, ndi kusintha kwa ndondomeko za boma.",
+    "language": "ny"
+  },
+  {
+    "question": "Ndingakonzekere bwanji maphunziro a ana anga ku Malawi?",
+    "answer": "Yambani akaunti yosungira kapena yogulitsira yokhazikika, ikani zowonjezera pamwezi, ganizirani mabondi aphunziro, kapena gulitsani m'katundu opezera mapeto pazofunika zamaphunziro mtsogolo.",
+    "language": "ny"
+  },
+  {
+    "question": "Ndingasunge bwanji pakusiya ntchito?",
+    "answer": "Lingalirani kusunga mpaka 15-20% ya mapeto anu pamwezi, sinthani kutengera zomwe mukuyembekezera, ndi kuganizira kukwera kwa mitengo ndi zokwana za thanzi mukamakonzekera.",
+    "language": "ny"
+  },
+  {
+    "question": "Kodi ndingapezere ulaliki wachizindikiro pa zachuma ku Malawi?",
+    "answer": "Inde. Mabanki ambiri, makampani ogulitsa, ndi alangizi a zachuma ovomerezeka amapatsa ntchito zothandizira kupanga kusunga, kugulitsa, ndi ndondomeko zosiya ntchito.",
+    "language": "ny"
+  },
+  {
+    "question": "Kufunika koyamba kugulitsa ndi kotani?",
+    "answer": "Kuyamba mwachangu kumalola kuti ndalama zanu zikule kudzera mukusonkhanitsa, kumachepetsa makokedwe osunga ndalama zambiri pambuyo pake, ndi kuthandizani kufika pazolinga zanu za zachuma zaanthawi yayitali.",
+    "language": "ny"
+  },
+  {
+    "question": "Mtundu uti wa inishuarensi ulipo ku Malawi?",
+    "answer": "Mtundu wa inishuarensi womalembedwa uli ndi inishuarensi ya umoyo, inishuarensi ya thanzi, inishuarensi ya galimoto, inishuarensi ya katundu, ndi inishuarensi ya bizinesi.",
+    "language": "ny"
+  },
+  {
+    "question": "Inishuarensi yotani yomwe imayenera kuchitika ku Malawi?",
+    "answer": "Inishuarensi ya galimoto ya gulu lachitatu imayenera kuchitika kwa eni galimoto onse. Zina zabizinesi ndi zolakwa za ogwira nawo ntchito zingafunike inishuarensi mwa lamulo.",
+    "language": "ny"
+  },
+  {
+    "question": "Nchifukwa chiyani inishuarensi ndi yofunika?",
+    "answer": "Inishuarensi imatetezani inu ndi banja lanu kuchokera pakutayika kwa zachuma chifukwa cha ngozi, matenda, kuwonongeka kwa katundu, kapena zochitika zosayembekezereka.",
+    "language": "ny"
+  },
+  {
+    "question": "Ndingafunsire bwanji inishuarensi ku Malawi?",
+    "answer": "Mungafunse kudzera kumakampani a inishuarensi, mabanki, kapena ogwira nawo ntchito ovomerezeka. Perekani zolemba zofunika, sankhani ndondomeko yoteteza, ndi kulipira malipiro.",
+    "language": "ny"
+  },
+  {
+    "question": "Bungwe la microfinance (MFI) ndi chiyani?",
+    "answer": "Mabungwe a microfinance amapatsa mangawa ang'onoang'ono, kusunga, ndi ntchito zina zachuma kwa anthu olowa mapeto ochepa kapena magulu omwe alibe mwayi wopeza mabanki.",
+    "language": "ny"
+  },
+  {
+    "question": "MFI imathandiza bwanji mabizinesi ang'onoang'ono ku Malawi?",
+    "answer": "MFI imapatsa mangawa ang'onoang'ono, maphunziro, ndi thandizo kwa wamalonda, zomwe zimawapangitsa kuyamba kapena kukulitsa mabizinesi, kugula zida, ndi kubweretsa kukhalitsa.",
+    "language": "ny"
+  },
+  {
+    "question": "Mavuto omwe amakumana nawo mabizinesi ang'onoang'ono popeza ndalama ndi otani?",
+    "answer": "Magawowa ambiri, kupeza chowonjezera, kupeza mbiri yokweretsa yochepa, kudziwa zachuma kosakwanira, ndi njira zautali zofunsira zimapanga kuti zikhale zovuta kwa mabizinesi ang'onoang'ono kupeza ndalama.",
+    "language": "ny"
+  },
+  {
+    "question": "Ndingayambire bwanji bizinesi yaching'ono ku Malawi?",
+    "answer": "Dziwani lingaliro labizinesi lomwe lingagwire, yesani msika, pangani ndondomeko yabizinesi yosavuta, pezani ndalama zoyambira kudzera mukusunga, mangawa, kapena MFI, ndi kulembetsa bizinesi yanu ndi amene akugwira.",
+    "language": "ny"
+  },
+  {
+    "question": "Ndingatumize bwanji ndalama kwa wina kumudzi pogwiritsa ntchito ndalama zam'manja?",
+    "answer": "Gwiritsani ntchito Airtel Money kapena TNM Mpamba: lembani nambala ya USSD (*211# ya Airtel, *444# ya Mpamba), sankhani 'Tumiza Ndalama', lowetsani nambala yomwe mugamulira ndi ndalama, tsimikizani ndi PIN yanu, ndi kulengeza wogamulira.",
+    "language": "ny"
+  },
+  {
+    "question": "Kodi ndingapezere mangawa kubanki ku Malawi?",
+    "answer": "Inde, mungafunse mangawa a inu, a bizinesi, kapena ang'onoang'ono kumabanki. Mabanki adayesera mbiri yanu yokweretsa, chowonjezera, ndi kutha kwanu kubweza asanadalitse.",
+    "language": "ny"
+  },
+  {
+    "question": "Chowonjezera (collateral) ndi chiyani ndipo chimafunika chifukwa chiyani pa mangawa?",
+    "answer": "Chowonjezera ndi katundu womwe wapatsidwa kuti ateteze mangawa. Zimachepetsa njala kwa wokweretsa ndi kuwonjezera mwayi wovomerezedwa mangawa.",
+    "language": "ny"
+  },
+  {
+    "question": "Magawowa a ndalama zowonjezera pa mangawa ku Malawi ndi otani?",
+    "answer": "Magawowa amasiyana kudzera banki, mtundu wamangawa, ndi njala. Mangawa a inu ndi a bizinesi amakhala kuchokera pa 20% mpaka 40% pagulu, pomwe mangawa ang'onoang'ono angakhale apamwamba.",
+    "language": "ny"
+  },
+  {
+    "question": "Ndingawonjezere bwanji mwayi wanga wopeza mangawa?",
+    "answer": "Sungani mkhalidwe wabwino wokweretsa, perekani zolemba zoyenera, perekani chowonjezera ngati chofunikira, ndi kuonetsa ndondomeko yowoneka yogwiritsa ntchito mangawa ndi kubweza.",
+    "language": "ny"
+  },
+  {
+    "question": "Misonkho yotani imene anthu amalipira ku Malawi?",
+    "answer": "Anthu amalipira Pay As You Earn (PAYE) pa malipiro, Value Added Tax (VAT) pa katundu ndi ntchito, ndi misonkho yosiyanasiyana pa ndalama zowonjezera ndi zogawana. Magawowa apamwamba amagwira ntchito pa mapeto.",
+    "language": "ny"
+  },
+  {
+    "question": "Value Added Tax (VAT) ku Malawi ndi chiyani?",
+    "answer": "VAT ndi msonkho wogwiritsidwa ntchito pa katundu ndi ntchito zambiri. Gawo lovomerezeka ndi 16.5%, ndi zina zopanda mtengo kapena zopanda.",
+    "language": "ny"
+  },
+  {
+    "question": "Ndingawonetsetse bwanji kuti ndikugwira malamulo a misonkho ku Malawi?",
+    "answer": "Lembetsani ndi Bungwe la Misonkho la Malawi (MRA), sungani zolemba zolondola za mapeto ndi malipiro, lemberani kubweza nthawi yake, ndi kulipira misonkho yonse yofunika.",
+    "language": "ny"
+  },
+  {
+    "question": "Kudziwa zachuma ndi chiyani ndipo nchifukwa chiyani ndikofunika?",
+    "answer": "Kudziwa zachuma ndi kutha kumvetsa ndi kugwiritsa ntchito luso la zachuma. Zimathandiza pochita zisankho zolondola, kuyendetsa ndalama, kupewa mangawa, ndi kumanga chuma.",
+    "language": "ny"
+  },
+  {
+    "question": "Ndingawonjezere bwanji kudziwa kwanga za zachuma?",
+    "answer": "Werengani mabuku kapena zinthu zapaintaneti za zachuma, pitani m'mabizinesi kapena maphunziro, funsani alangizi a zachuma, ndi kuyesa kupanga bajeti, kusunga, ndi kugulitsa.",
+    "language": "ny"
+  },
+  {
+    "question": "Ndingateteze bwanji akaunti yanga ya ndalama zam'manja?",
+    "answer": "Musagawane PIN yanu, yambitsani kutsata kwa SIM pafoni yanu, lemberani SIM yanu ndi chizindikiritso chanu, yang'anani zizindikiro zamalumikizidwe, gwiritsani ntchito ogulitsa ovomerezeka okha, lemberani foni zotayika mwamsanga, ndi kusintha PIN yanu mpira.",
+    "language": "ny"
+  },
+  {
+    "question": "Ndingachite chiyani ngati ndingaganize chinyengo pa ndalama zam'manja zanga?",
+    "answer": "Lumikizanani mwamsanga ndi wopatsa wanu wa netiweki yam'manja, sinthani PIN yanu, yang'anani mbiri yanu yamalumikizidwe, lemberani kwa apolisi ngati ndalama zaba, ndi kusunga zolemba zamalumikizidwe ngati umboni.",
+    "language": "ny"
+  },
+  {
+    "question": "Ndingayesere bwanji kusala ndalama zam'manja?",
+    "answer": "Gwiritsani ntchito nambala ya USSD ya wopatsa wanu (*211# ya Airtel Money, *444# ya Mpamba), tsatirani zomwe zikuwonetsedwa pachiwonetsero kuyesa kusala, kapena gwiritsani ntchito pulogalamu yovomerezeka ya ndalama zam'manja.",
+    "language": "ny"
+  },
+  {
+    "question": "Ndingatulutse bwanji ndalama kuchokera ku ndalama zam'manja?",
+    "answer": "Pezani wogulitsa wolembedwa, sankhani 'Tulutsa Ndalama Zovuta' kuchokera kumenyu yanu ya ndalama zam'manja, lowetsani ID ya wogulitsa ndi ndalama, tsimikizani ndi PIN yanu, ndi kusonkhanitsa ndalama zovuta kuchokera kwa wogulitsa.",
+    "language": "ny"
+  },
+  {
+    "question": "Mkhalidwe wokweretsa (credit score) ndi chiyani ndipo nchifukwa chiyani ndi wofunika?",
+    "answer": "Mkhalidwe wokweretsa ndi nambala yomwe imakuyimirani kuti mungabwezere bwanji. Zimakhudza kutha kwanu kupeza mangawa, magawowa a ndalama zowonjezera, ndi mwayi wachuma. Kusunga mkhalidwe wabwino kumakuthandizani kupeza kirediti mosavuta.",
+    "language": "ny"
+  },
+  {
+    "question": "Ndingayesere bwanji mkhalidwe wanga wokweretsa ku Malawi?",
+    "answer": "Mungafunse mbiri yanu yokweretsa kuchokera ku Credit Data CRB, Bungwe Lovomerezeka Lokweretsera ku Malawi, mpira pa malipiro ang'onoang'ono. Mabanki angakupatseniso zambiri zokweretsa.",
+    "language": "ny"
+  },
+  {
+    "question": "Ndingawonjezere bwanji mkhalidwe wanga wokweretsa?",
+    "answer": "Lipirani mabilo nthawi yake, pepani kukwereta kwambiri, sungani gawo lochepa lamangawa pa mapeto, ndi kuyang'ananso mbiri yanu yokweretsa pazolakwika.",
+    "language": "ny"
+  },
+  {
+    "question": "Nchifukwa chiyani ndikofunika kukhala ndi ndalama zamavuto?",
+    "answer": "Ndalama zamavuto imapatsa chitetezo cha zachuma pazochitika zosayembekezereka monga zokwana za thanzi, kufalitsidwa ntchito, kapena kukonza kwa mwadzidzidzi, zomwe zikuthandizani kupewa mangawa ndi kusunga kukhazikika kwa zachuma.",
+    "language": "ny"
+  },
+  {
+    "question": "Ndingasunge bwanji mu ndalama zanga zamavuto?",
+    "answer": "Lingalirani kusunga ndalama zokwanira kukwanitsa malipiro a miyezi itatu mpaka isanu ndi umodzi muakaunti ina yopezeka mosavuta.",
+    "language": "ny"
+  },
+  {
+    "question": "Ndingayambire bwanji kukonzekera kusiya ntchito ku Malawi?",
+    "answer": "Yambani mwachangu powonjezera mu ndondomeko ya pensi, kusunga mpira, kugulitsa m'zida zopanda njala, ndi kuyang'ananso zolinga zanu za zachuma mpira.",
+    "language": "ny"
+  },
+  {
+    "question": "Njira ziti zogulitsira zilipo ku Malawi?",
+    "answer": "Zosankha zili ndi Malawi Stock Exchange, mabondi a boma, zosungira zokhazikika, ndalama zagulu, ndi nyumba. Chosankha chilichonse chili ndi njala ndi kubwezera kosiyana.",
+    "language": "ny"
+  },
+  {
+    "question": "Ndingayambire bwanji kugulitsa pa Malawi Stock Exchange?",
+    "answer": "Tsegulani akaunti yogulitsa ndi CSD ndi wogulitsa wa masheya yemwe waloledwa, yeserani makampani omwe alembedwa, ndi kuika maoda ogula/ogulitsa kudzera kwa wogulitsa wanu.",
+    "language": "ny"
+  },
+  {
+    "question": "Zabwino zogulitsa ndi zotani?",
+    "answer": "Kugulitsa kumathandiza kukulitsa chuma chanu, kupatsa chitetezo cha zachuma, kukana kukwera kwa mitengo, ndi kukukonzeretsani pazolinga zaanthawi yayitali monga kusiya ntchito kapena maphunziro.",
+    "language": "ny"
+  },
+  {
+    "question": "Ndingakhazikitse bwanji zolinga zanga za zachuma?",
+    "answer": "Khazikitsani zolinga zowoneka, zotheka, izi ziyike panjira yoyamba, pangani bajeti, yang'anani kupita kwao mpira, ndi kusintha zikonzero zanu mukafunika.",
+    "language": "ny"
+  },
+  {
+    "question": "Ndingayendetse bwanji ndalama zanga?",
+    "answer": "Yang'anani mapeto ndi malipiro anu, pangani bajeti, sungani mpira, chepetsani malipiro osafunikira, ndi kudzitsogolera inu nokha za mfundo zoyambira za zachuma.",
+    "language": "ny"
+  },
+  {
+    "question": "Nchifukwa chiyani kudziwa zachuma ndi kofunika?",
+    "answer": "Kudziwa zachuma kumakuthandizani kuchita zisankho zolondola, kupewa mangawa, kuyendetsa ndalama, kusunga mtsogolo, ndi kukhala ndi chuma chokhazikika.",
+    "language": "ny"
+  },
+  {
+    "question": "Nchifukwa chiyani ndalama za pa Mpamba (TNM) zili ndi phindu?",
+    "answer": "Mpamba imakuthandizani kutumiza ndalama, kulipira ma bilo, gulitsa ma airtime, ndipo mungagulenso katundu pa malo ogulitsira.",
+    "language": "ny"
+  },
+  {
+    "question": "Mungayesere bwanji kudziwa ndalama zanu zotsala pa Airtel Money?",
+    "answer": "Imani *555# kenaka sankhani njira yoti 'Check Balance' kuti mudziwe ndalama zanu zomwe zili zatsala.",
+    "language": "ny"
+  },
+  {
+    "question": "Ma bundle a TNM data amagwira ntchito kwa nthawi yayitali bwanji?",
+    "answer": "Zimatengera mtundu wa bundle. Muli ndi ma bundle a masiku 1, 3, 7, 30 kapena miyezi. Yesani kuyimba *111# kudziwa zambiri.",
+    "language": "ny"
+  },
+  {
+    "question": "Mungalandire bwanji ndalama kuchokera kwa wina pa Airtel Money?",
+    "answer": "Perekani nambala yanu ya foni kwa alendo anu. Akatuma, ndalama zidzafika m'akaunti yanu ya Airtel Money popanda malipiro.",
+    "language": "ny"
+  },
+  {
+    "question": "Ndi ma bundle ati omwe TNM amapereka a data?",
+    "answer": "TNM imapereka mitundu yosiyanasiyana ya ma bundle: a WhatsApp, a m'ma soshelo media, a data wamba, ndi a opita pa intaneti.",
+    "language": "ny"
+  },
+  {
+    "question": "Mungagulire bwanji ma airtime kwa wina pa Airtel?",
+    "answer": "Imani *555# kenaka sankhani 'Airtime Transfer' kulowa nambala ya alendo anu ndi ndalama zomwe mukufuna kutumiza.",
+    "language": "ny"
+  },
+  {
+    "question": "Ndi chiyani chimene TNM Mpamba Ndi Mwayi chimachitika?",
+    "answer": "Mpamba Ndi Mwayi ndi mpikisano wopezeka kwa ogwiritsa ntchito Mpamba. Mugawananso ndalama zopanda phindu pokhala mukugwiritsa ntchito Mpamba.",
+    "language": "ny"
+  },
+  {
+    "question": "Mungalipire bwanji bilo la magetsi (ESCOM) pogwiritsa ntchito Airtel Money?",
+    "answer": "Pitani ku menyu ya *555#, sankhani 'Pay Bill', kenaka sankhani ESCOM ndi kulowa nambala yanu ya bilo kuti mulipire.",
+    "language": "ny"
+  },
+  {
+    "question": "Ndi ma bundle ati a data omwe amagwiritsidwa ntchito pa sukulu?",
+    "answer": "TNM imapereka ma bundle a data ophira kwambiri kwa ophunzira. Imani *111# kapena pitani ku ofesi ya TNM kuti mudziwe zambiri.",
+    "language": "ny"
+  },
+  {
+    "question": "Mungayesere bwanji ma miniti ndi ma SMS omwe mwasala pa Airtel?",
+    "answer": "Imani *444# kuti muwone zambiri za ma miniti, ma SMS, ndi data omwe mwasala.",
+    "language": "ny"
+  },
+  {
+    "question": "Ndi ntchito iti ya bizinesi imene TNM imapereka?",
+    "answer": "TNM imathandiza mabizinesi pogawa ma intaneti, kutumiza mauthenga a SMS kwa anthu ambiri, ndi ma akaunti a Mpamba a bizinesi.",
+    "language": "ny"
+  },
+  {
+    "question": "Mungapezere bwanji chikwereti (loan) pa Airtel Money?",
+    "answer": "Mukhoza kuyesera kukopa ndalama pogwiritsa ntchito Airtel Money Kwacha poyimba *555# ndikusankha 'Get Loan' ngati mwalephera kugwiritsa ntchito.",
+    "language": "ny"
+  },
+  {
+    "question": "Mpamba ya TNM imathandiza bwanji olima?",
+    "answer": "Olima amatha kulandira ndalama zochokera kumalonda awo pogwiritsa ntchito Mpamba, komanso kulipira mbewu ndi zida zina zolima.",
+    "language": "ny"
+  },
+  {
+    "question": "Mungasinthe bwanji kuchokera ku Airtel yokwerenga (prepaid) kupita ku yokwerenga (postpaid)?",
+    "answer": "Pitani ku ofesi ya Airtel ndi chitupa, ndipo adzakuthandizani kulemba fomu yokhazikitsa akaunti yokwerenga.",
+    "language": "ny"
+  },
+  {
+    "question": "Ndi ola liti Customer Care ya TNM imagwira ntchito?",
+    "answer": "Mutha kuwafunsa (Customer Care) nthawi iliyonse polandira nambala 212 kwaulere, kapena kupita pa ofesi ya TNM.",
+    "language": "ny"
+  },
+  {
+    "question": "Mungasunge bwanji ndalama pa Airtel Money?",
+    "answer": "Mukhoza kusunga ndalama zanu pogwiritsa ntchito 'Kwacha Saving' pa menyu ya *555# kuti mudziwe zambiri.",
+    "language": "ny"
+  },
+  {
+    "question": "Ndi ma bundle ati a masewera omwe TNM amapereka?",
+    "answer": "TNM imapereka ma bundle a masewera, kuphatikiza a masewera a YouTube, Facebook, WhatsApp, ndi Spotify.",
+    "language": "ny"
+  },
+  {
+    "question": "Mungachite bwanji ngati mufoni yanu yatayika kapena kuba ndi SIM ya Airtel?",
+    "answer": "Imani 100 msanga kwambiri kuti mutseke SIM yanu, kenaka pitani ku ofesi ya Airtel kuti mutsegule Airtel Money.",
+    "language": "ny"
+  },
+  {
+    "question": "Ndi chifukwa chiyani ma bundle a TNM amatha msanga?",
+    "answer": "Zingakhale chifukwa cha kugwiritsa ntchito masewera omwe amagwiritsa data ambiri, kapena kulibe kuyang'anira data pogwiritsa ntchito foni.",
+    "language": "ny"
+  },
+  {
+    "question": "Mungagwiritse ntchito bwanji Airtel Money kugula malonda pa sitolo?",
+    "answer": "Perekani nambala yanu ya foni kwa wogulitsa, kenaka adzalowa ndalama zanu pa Airtel Money kuti adzakuitiraninso ndalama zogula.",
+    "language": "ny"
+  },
+  {
+    "question": "Nchifukwa chiyani ndalama za pa Mpamba (TNM) zili ndi phindu?",
+    "answer": "Mpamba imakuthandizani kutumiza ndalama, kulipira ma bilo, gulitsa ma airtime, ndipo mungagulenso katundu pa malo ogulitsira.",
+    "language": "ny"
+  },
+  {
+    "question": "Mungayesere bwanji kudziwa ndalama zanu zotsala pa Airtel Money?",
+    "answer": "Imani *555# kenaka sankhani njira yoti 'Check Balance' kuti mudziwe ndalama zanu zomwe zili zatsala.",
+    "language": "ny"
+  },
+  {
+    "question": "Ma bundle a TNM data amagwira ntchito kwa nthawi yayitali bwanji?",
+    "answer": "Zimatengera mtundu wa bundle. Muli ndi ma bundle a masiku 1, 3, 7, 30 kapena miyezi. Yesani kuyimba *111# kudziwa zambiri.",
+    "language": "ny"
+  },
+  {
+    "question": "Mungalandire bwanji ndalama kuchokera kwa wina pa Airtel Money?",
+    "answer": "Perekani nambala yanu ya foni kwa alendo anu. Akatuma, ndalama zidzafika m'akaunti yanu ya Airtel Money popanda malipiro.",
+    "language": "ny"
+  },
+  {
+    "question": "Ndi ma bundle ati omwe TNM amapereka a data?",
+    "answer": "TNM imapereka mitundu yosiyanasiyana ya ma bundle: a WhatsApp, a m'ma soshelo media, a data wamba, ndi a opita pa intaneti.",
+    "language": "ny"
+  },
+  {
+    "question": "Mungagulire bwanji ma airtime kwa wina pa Airtel?",
+    "answer": "Imani *555# kenaka sankhani 'Airtime Transfer' kulowa nambala ya alendo anu ndi ndalama zomwe mukufuna kutumiza.",
+    "language": "ny"
+  },
+  {
+    "question": "Ndi chiyani chimene TNM Mpamba Ndi Mwayi chimachitika?",
+    "answer": "Mpamba Ndi Mwayi ndi mpikisano wopezeka kwa ogwiritsa ntchito Mpamba. Mugawananso ndalama zopanda phindu pokhala mukugwiritsa ntchito Mpamba.",
+    "language": "ny"
+  },
+  {
+    "question": "Mungalipire bwanji bilo la magetsi (ESCOM) pogwiritsa ntchito Airtel Money?",
+    "answer": "Pitani ku menyu ya *555#, sankhani 'Pay Bill', kenaka sankhani ESCOM ndi kulowa nambala yanu ya bilo kuti mulipire.",
+    "language": "ny"
+  },
+  {
+    "question": "Ndi ma bundle ati a data omwe amagwiritsidwa ntchito pa sukulu?",
+    "answer": "TNM imapereka ma bundle a data ophira kwambiri kwa ophunzira. Imani *111# kapena pitani ku ofesi ya TNM kuti mudziwe zambiri.",
+    "language": "ny"
+  },
+  {
+    "question": "Mungayesere bwanji ma miniti ndi ma SMS omwe mwasala pa Airtel?",
+    "answer": "Imani *444# kuti muwone zambiri za ma miniti, ma SMS, ndi data omwe mwasala.",
+    "language": "ny"
+  },
+  {
+    "question": "Ndi ntchito iti ya bizinesi imene TNM imapereka?",
+    "answer": "TNM imathandiza mabizinesi pogawa ma intaneti, kutumiza mauthenga a SMS kwa anthu ambiri, ndi ma akaunti a Mpamba a bizinesi.",
+    "language": "ny"
+  },
+  {
+    "question": "Mungapezere bwanji chikwereti (loan) pa Airtel Money?",
+    "answer": "Mukhoza kuyesera kukopa ndalama pogwiritsa ntchito Airtel Money Kwacha poyimba *555# ndikusankha 'Get Loan' ngati mwalephera kugwiritsa ntchito.",
+    "language": "ny"
+  },
+  {
+    "question": "Mpamba ya TNM imathandiza bwanji olima?",
+    "answer": "Olima amatha kulandira ndalama zochokera kumalonda awo pogwiritsa ntchito Mpamba, komanso kulipira mbewu ndi zida zina zolima.",
+    "language": "ny"
+  },
+  {
+    "question": "Mungasinthe bwanji kuchokera ku Airtel yokwerenga (prepaid) kupita ku yokwerenga (postpaid)?",
+    "answer": "Pitani ku ofesi ya Airtel ndi chitupa, ndipo adzakuthandizani kulemba fomu yokhazikitsa akaunti yokwerenga.",
+    "language": "ny"
+  },
+  {
+    "question": "Ndi ola liti Customer Care ya TNM imagwira ntchito?",
+    "answer": "Mutha kuwafunsa (Customer Care) nthawi iliyonse polandira nambala 212 kwaulere, kapena kupita pa ofesi ya TNM.",
+    "language": "ny"
+  },
+  {
+    "question": "Mungasunge bwanji ndalama pa Airtel Money?",
+    "answer": "Mukhoza kusunga ndalama zanu pogwiritsa ntchito 'Kwacha Saving' pa menyu ya *555# kuti mudziwe zambiri.",
+    "language": "ny"
+  },
+  {
+    "question": "Ndi ma bundle ati a masewera omwe TNM amapereka?",
+    "answer": "TNM imapereka ma bundle a masewera, kuphatikiza a masewera a YouTube, Facebook, WhatsApp, ndi Spotify.",
+    "language": "ny"
+  },
+  {
+    "question": "Mungachite bwanji ngati mufoni yanu yatayika kapena kuba ndi SIM ya Airtel?",
+    "answer": "Imani 100 msanga kwambiri kuti mutseke SIM yanu, kenaka pitani ku ofesi ya Airtel kuti mutsegule Airtel Money.",
+    "language": "ny"
+  },
+  {
+    "question": "Ndi chifukwa chiyani ma bundle a TNM amatha msanga?",
+    "answer": "Zingakhale chifukwa cha kugwiritsa ntchito masewera omwe amagwiritsa data ambiri, kapena kulibe kuyang'anira data pogwiritsa ntchito foni.",
+    "language": "ny"
+  },
+  {
+    "question": "Mungagwiritse ntchito bwanji Airtel Money kugula malonda pa sitolo?",
+    "answer": "Perekani nambala yanu ya foni kwa wogulitsa, kenaka adzalowa ndalama zanu pa Airtel Money kuti adzakuitiraninso ndalama zogula.",
+    "language": "ny"
+  },
+  {
+    "question": "Ndatumiza ndalama pa Mpamba kwa nambala yolakwika. Ndingabwezedwe bwanji ndalama zanga?",
+    "answer": "Chitani izi mwamsanga: Imbani 444 kwaulere, funsani za ndalama zomwe zatayika. Perekani tsiku, nthawi, ndi nambala yomwe mwatuma. Ngati ndalama sizinachotsedwe, TNM ingatheza ndikuyesera kubweza. Pitirizani kuyimba 444 kwa 3 masiku.",
+    "language": "ny"
+  },
+  {
+    "question": "Ndataya chitsanzo cha SIM yanga cha TNM. Ndingatengere bwanji chitsanzo chatsopano?",
+    "answer": "Pitani ku ofesi ya TNM iliyonse ndi chitupa chanu. Ndalama zochita izi ndi MK1,500. Muthanso kuyitanitsa 212 kuti mudziwe ofesi yapafupi yomwe ingakuthandizeni.",
+    "language": "ny"
+  },
+  {
+    "question": "Ndasowa ma airtime angu pa Airtel popanda kugwiritsa ntchito. Zingakhale chiyani?",
+    "answer": "Zingakhale: Ma airtime anatha, kapena mwina mwatenga ma bonus airtime omwe amatha posachedwa. Imbani *123# kudziwa zambiri, kapena imbani 100 kuti mugwiritse ntchito thandizo.",
+    "language": "ny"
+  },
+  {
+    "question": "Ndimakonda kugwiritsa ntchito data yanga pa Airtel, koma imatha mwamsanga. Ndingathe bwanji kuyang'ana momwe ndimagwiritsira ntchito data?",
+    "answer": "Yesani kuyimba *444# ndikusankha 'Data Balance'. Mutha kuyika data usage tracker pa foni yanu. Onetsetsani kuti simusiya ma app akuyenda kumbuyo, ndipo musasewere masewera amakanema popanda kuyika data bundles.",
+    "language": "ny"
+  },
+  {
+    "question": "Ndatenga chikwereti pa Airtel Money koma sindikubweza. Zingakhale zotsatira ziti?",
+    "answer": "Mungakhale osalanda chikwereti china, ndipo mukhoza kulembedwa ku Credit Reference Bureau. Izi zingakulepheretseni kugula ngongole mtsogolo. Bwezerani ndalama mwamsanga kuti mupewe ndalama zowonjezera ndi mavuto ena.",
+    "language": "ny"
+  },
+  {
+    "question": "Ndingagwiritse ntchito bwanji ma bonus airtime omwe ndimalandira pa Airtel?",
+    "answer": "Ma bonus airtime amagwiritsidwa ntchito pokoka foni ku Malawi okha. Sangagwiritsidwe ntchito potumiza ndalama, kulipira bilo, kapena kugula ma bundle. Imbani *123# kudziwa zambiri za ma bonus anu.",
+    "language": "ny"
+  },
+  {
+    "question": "Foni yanga ya TNM siimaonesa 4G pamalo amene ali ndi coverage. Ndingachite chiyani?",
+    "answer": "Onetsetsani kuti: Foni yanu ikuthandizira 4G, ma network settings akukhazikitsidwa bwino, ndipo SIM yanu ndi yatsopano. Ngati vutoli likupitirira, imbani 212 kapena pitani ku ofesi ya TNM.",
+    "language": "ny"
+  },
+  {
+    "question": "Ndingasinthe bwanji PIN yanga ya Airtel Money?",
+    "answer": "Pitani ku menyu ya *555#. Sankhani 'My Account' kenaka 'Change PIN'. Muyenera kudziwa PIN yako yakale kuti musinthe.",
+    "language": "ny"
+  },
+  {
+    "question": "Ndingatenge bwanji ma statement a ndalama zanga pa Mpamba?",
+    "answer": "Pitani ku ofesi ya TNM ndi chitupa chanu. Akhoza kukupatsani ma statement a ndalama zanu zonse. Ndalama zake ndi MK500 pa statement.",
+    "language": "ny"
+  },
+  {
+    "question": "Ma SMS a promotion pa Airtel amabwera nthawi zonse. Ndingawathe bwanji?",
+    "answer": "Imbani *424# kenaka sankhani njira yoti 'Opt Out'. Kapena imbani 100 ndikuwafunsa ogwira ntchito kuti akuthandizeni kuletsa ma promotional SMS.",
+    "language": "ny"
+  },
+  {
+    "question": "Ndatenga data bundle pa TNM koma sindingagwiritse ntchito intaneti. Ndingachite chiyani?",
+    "answer": "Yatsani ndi kuzimitsa foni. Onetsetsani kuti data roaming yazimitsidwa. Ngati vutoli likupitirira, imbani 212 kapena pitani ku ofesi ya TNM.",
+    "language": "ny"
+  },
+  {
+    "question": "Ndingagwiritse ntchito bwanji Airtel Money kutumiza ndalama kunja?",
+    "answer": "Airtel Money imathandiza kutumiza ndalama ku Airtel Money ku Zambia, Tanzania, Uganda, Niger, Congo, Gabon, Kenya, Rwanda, Madagascar, ndi Seychelles. Tumizani mwachizolowezi kudzera pa *555#.",
+    "language": "ny"
+  },
+  {
+    "question": "Ndingapange bwanji Mpamba merchant account ya bizinesi yanga?",
+    "answer": "Pitani ku ofesi ya TNM ndi ma paper a bizinesi (business registration, chitupa, ndi ma bank statement). Akhoza kukuthandizani kulemba Mpamba merchant account.",
+    "language": "ny"
+  },
+  {
+    "question": "Ndasowa ma USSD codes a Airtel. Ndingawapeze bwanji?",
+    "answer": "Ma USSD codes a Airtel ndi awa: *555# (Airtel Money), *444# (Data & Airtime), *123# (Bonus & Offers). Imbani 100 ngati muli ndi mafunso ena.",
+    "language": "ny"
+  },
+  {
+    "question": "Ndingayimitse bwanji auto-renewal ya data bundle pa TNM?",
+    "answer": "Pitani ku *111# menyu, sankhani 'Data Bundles', kenaka 'My Data Settings'. Kuchokera pomwepo, mutha kusintha auto-renewal settings.",
+    "language": "ny"
+  },
+  {
+    "question": "Ndingapange bwanji group payment pogwiritsa ntchito Mpamba?",
+    "answer": "Pitani ku ofesi ya TNM kuti mulembe Mpamba group payment account. Izi zimagwiritsidwa ntchito pa wedding, funeral, kapena bizinesi group payments.",
+    "language": "ny"
+  },
+  {
+    "question": "Ndingagwiritse ntchito bwanji Airtel Money kulisunga insurance?",
+    "answer": "Airtel Money imapereka ma micro-insurance okhudzana ndi umoyo, imfa, ndi ipanda. Pitani ku *555# menyu ndikusankha 'Insurance' kuti mudziwe zambiri.",
+    "language": "ny"
+  },
+  {
+    "question": "Ndingalipire bwanji TV license pogwiritsa ntchito Mpamba?",
+    "answer": "Pitani ku menyu ya Mpamba poyimba *444#, sankhani 'Pay Bill', kenaka sankhani 'MACRA' kapena 'TV License'. Lowani customer number yanu kuti mulipire.",
+    "language": "ny"
+  }
+]
